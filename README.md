@@ -1,5 +1,7 @@
 # Foydali ilovalar
 
+![Foydali ilovalar](img/muqova-katta.jpg)
+
 O‘zbek tilidagi 22 ta kundalik ilova. Hammasi brauzerda ishlaydi, o‘rnatish shart emas. Ma’lumotlar faqat sizning qurilmangizda (localStorage) saqlanadi.
 
 **Hammasi bitta joyda:** https://oybek2009-chess.github.io/foydali-ilovalar/
