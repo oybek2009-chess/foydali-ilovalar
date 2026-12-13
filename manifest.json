@@ -1,0 +1,16 @@
+{
+  "name": "Foydali ilovalar",
+  "short_name": "Ilovalar",
+  "description": "O‘zbek tilidagi 22 ta foydali brauzer ilovasi",
+  "lang": "uz",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e9eaec",
+  "theme_color": "#ff4f00",
+  "icons": [
+    {"src": "img/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "img/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}
