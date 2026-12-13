@@ -65,6 +65,8 @@ const APPS=[
  ['vazifalar','Vazifalar'],['odatlar','Odatlar'],['xarajatlar','Moliya'],['pomodoro','Pomodoro'],
  ['konvertor','Konvertor'],['kredit','Kredit va omonat'],['sana','Yosh va sana'],['eslatmalar','Eslatmalar'],
  ['parol','Parol'],['tmi','Salomatlik'],['hisob','Hisobni bo‘lish'],['matn','Matn vositalari'],
+ ['kalkulyator','Kalkulyator'],['sekundomer','Sekundomer va taymer'],['tasodif','Tasodifiy tanlov'],['qrkod','QR-kod'],['kartochka','So‘z kartochkalari'],
+ ['yozish','Yozish tezligi'],['kundalik','Kundalik'],['jadval','Dars jadvali'],['kommunal','Kommunal to‘lovlar'],['xarid','Xarid ro‘yxati'],
  ['zaxira','Zaxira va sozlamalar']];
 const DEF={};const inited={};let cur=null;
 function app(id,def){DEF[id]=def}
@@ -131,7 +133,13 @@ function bootSingle(id){
   const sec=$(id),d=DEF[id];inited[id]=true;cur=id;
   if(d&&d.init){try{d.init(sec)}catch(e){console.error(e);sec.innerHTML=`<div class="err"><b>Bu ilovani ochishda xato yuz berdi.</b><br><span class="mono tiny">${esc(e.message)}</span></div>`}}else sec.innerHTML='<div class="err">Ilova yuklanmadi.</div>';
   if(d&&d.onShow)try{d.onShow()}catch(e){console.error(e)}}
+/* ---- muallif va aloqa ---- */
+function credits(){if($('fi-credits'))return;const f=document.createElement('footer');f.id='fi-credits';f.className='credits';
+  f.innerHTML=`<div><b>© ${Math.max(2026,new Date().getFullYear())} Foydali ilovalar.</b> Barcha huquqlar himoyalangan. Ilovalar kodi va dizaynini muallif ruxsatisiz nusxalash, sotish yoki o‘z nomingizdan tarqatish taqiqlanadi.</div>
+  <div class="contacts"><span>Muallif bilan bog‘lanish:</span><a href="https://t.me/x3_stone" target="_blank" rel="noopener">Telegram: @x3_stone</a><a href="tel:+998932838133">+998 93 283 81 33</a><a href="mailto:pb8074485@gmail.com">pb8074485@gmail.com</a></div>`;
+  document.body.appendChild(f)}
 function boot(){
+  credits();
   if(SINGLE)return bootSingle(SINGLE);
   $('nav').innerHTML=APPS.map(([id,t],i)=>(id=='zaxira'?'<hr>':'')+`<a href="#${id}" data-id="${id}"><span>${id=='bosh'?'··':id=='zaxira'?'··':pad(i)}</span>${esc(t)}</a>`).join('');
   $('main').innerHTML=APPS.map(([id])=>`<section class="app" id="${id}" hidden></section>`).join('');

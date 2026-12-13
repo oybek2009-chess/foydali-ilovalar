@@ -1,6 +1,6 @@
 # Foydali ilovalar
 
-O‘zbek tilidagi 12 ta kundalik ilova. Hammasi brauzerda ishlaydi, o‘rnatish shart emas. Ma’lumotlar faqat sizning qurilmangizda (localStorage) saqlanadi.
+O‘zbek tilidagi 22 ta kundalik ilova. Hammasi brauzerda ishlaydi, o‘rnatish shart emas. Ma’lumotlar faqat sizning qurilmangizda (localStorage) saqlanadi.
 
 **Hammasi bitta joyda:** https://oybek2009-chess.github.io/foydali-ilovalar/
 
@@ -18,6 +18,16 @@ O‘zbek tilidagi 12 ta kundalik ilova. Hammasi brauzerda ishlaydi, o‘rnatish 
 | Salomatlik kalkulyatori | https://oybek2009-chess.github.io/foydali-ilovalar/tmi/ | TMI, kunlik kaloriya, ideal vazn, yog‘ foizi, suv me’yori va vazn jurnali. |
 | Hisobni bo‘lish | https://oybek2009-chess.github.io/foydali-ilovalar/hisob/ | Restoran hisobini teng yoki taomlar bo‘yicha bo‘lish va guruh xarajatlarida kim kimga qancha qarzligi. |
 | Matn vositalari | https://oybek2009-chess.github.io/foydali-ilovalar/matn/ | Lotin↔Kirill, topish va almashtirish, qatorlarni saralash, so‘z va belgi hisoblagich. |
+| Kalkulyator | https://oybek2009-chess.github.io/foydali-ilovalar/kalkulyator/ | Oddiy va ilmiy kalkulyator, foiz, chegirma va QQS, kasrlar, hisoblar tarixi. |
+| Sekundomer va taymer | https://oybek2009-chess.github.io/foydali-ilovalar/sekundomer/ | Sekundomer va aylanalar, bir nechta taymer, interval (HIIT) mashg‘ulot va dunyo soati. |
+| Tasodifiy tanlov | https://oybek2009-chess.github.io/foydali-ilovalar/tasodif/ | Aylanuvchi g‘ildirak, tanga va zar, tasodifiy raqam, ro‘yxatdan g‘olib va jamoalarga bo‘lish. |
+| QR-kod | https://oybek2009-chess.github.io/foydali-ilovalar/qrkod/ | Havola, Wi-Fi, kontakt va boshqalar uchun QR-kod yaratish va rasmdan QR-kodni o‘qish. |
+| So‘z kartochkalari | https://oybek2009-chess.github.io/foydali-ilovalar/kartochka/ | Takrorlash tizimi bilan so‘z yodlash: kartochkalar, test, yozib tekshirish va statistika. |
+| Yozish tezligi | https://oybek2009-chess.github.io/foydali-ilovalar/yozish/ | O‘zbekcha va inglizcha yozish tezligi testi: WPM, aniqlik, xatolar va natijalar tarixi. |
+| Kundalik | https://oybek2009-chess.github.io/foydali-ilovalar/kundalik/ | Kayfiyat va minnatdorchilik yozuvlari bilan shaxsiy kundalik, kalendar va statistika. |
+| Dars jadvali | https://oybek2009-chess.github.io/foydali-ilovalar/jadval/ | Haftalik dars yoki ish jadvali: hozirgi dars, uy vazifalari, juft/toq hafta. |
+| Kommunal to‘lovlar | https://oybek2009-chess.github.io/foydali-ilovalar/kommunal/ | Elektr, gaz va suv hisoblagich ko‘rsatkichlari, tarif bo‘yicha hisob, to‘lovlar tarixi. |
+| Xarid ro‘yxati | https://oybek2009-chess.github.io/foydali-ilovalar/xarid/ | Narxlari bilan xarid ro‘yxatlari, kategoriyalar, byudjet, shablonlar va narxlar tarixi. |
 
 ## Tuzilishi
 
@@ -27,3 +37,13 @@ O‘zbek tilidagi 12 ta kundalik ilova. Hammasi brauzerda ishlaydi, o‘rnatish 
 - `css/app.css` — umumiy dizayn
 
 Ilovalar bir xil manzilda turgani uchun ma’lumotlar ular orasida umumiy: alohida sahifada yozgan vazifangiz umumiy sahifada ham ko‘rinadi.
+
+## Mualliflik huquqi va aloqa
+
+© 2026 Foydali ilovalar. Barcha huquqlar himoyalangan (qarang: [LICENSE](LICENSE)).
+
+Muallif bilan bog‘lanish:
+
+- Telegram: [@x3_stone](https://t.me/x3_stone)
+- Telefon: +998 93 283 81 33
+- Email: pb8074485@gmail.com

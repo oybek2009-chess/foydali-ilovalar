@@ -152,3 +152,10 @@ body.single nav{display:none}
 .others{max-width:1120px;margin:0 auto;padding:0 max(4vw,16px) 40px}
 .others h3{margin:0 0 10px}
 .others .chips a{text-decoration:none}
+/* muallif va aloqa */
+.credits{max-width:1320px;margin:0 auto;padding:22px max(4vw,16px) 36px;border-top:1px solid var(--line);color:var(--mut);font-size:14px;display:flex;flex-direction:column;gap:8px}
+body.single .credits{max-width:1120px}
+.credits b{color:var(--ink)}
+.credits .contacts{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.credits a{color:var(--acc2);font-weight:600;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.credits a:hover{text-decoration:underline}
