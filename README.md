@@ -2,7 +2,7 @@
 
 ![Foydali ilovalar](img/muqova-katta.jpg)
 
-O‘zbek tilidagi 57 ta kundalik ilova. Hammasi brauzerda ishlaydi, o‘rnatish shart emas. Ma’lumotlar faqat sizning qurilmangizda (localStorage) saqlanadi.
+O‘zbek tilidagi 77 ta kundalik ilova. Hammasi brauzerda ishlaydi, o‘rnatish shart emas. Ma’lumotlar faqat sizning qurilmangizda (localStorage) saqlanadi.
 
 **Hammasi bitta joyda:** https://oybek2009-chess.github.io/foydali-ilovalar/
 
@@ -65,6 +65,26 @@ O‘zbek tilidagi 57 ta kundalik ilova. Hammasi brauzerda ishlaydi, o‘rnatish 
 | Test tuzish | https://oybek2009-chess.github.io/foydali-ilovalar/test/ | Turli savol turlari, matndan import, vaqtli test topshirish, natijalar va xatolar tahlili. |
 | Xotira o‘yini | https://oybek2009-chess.github.io/foydali-ilovalar/xotira/ | Juftlarni topish, ketma-ketlikni eslash, raqamlarni yodlash va yo‘qolgan narsani topish o‘yinlari. |
 | X va O | https://oybek2009-chess.github.io/foydali-ilovalar/xo/ | Kompyuterga qarshi uch daraja, ikki kishilik o‘yin va katta taxtada qatorga terish rejimi. |
+| Hijriy taqvim | https://oybek2009-chess.github.io/foydali-ilovalar/hijriy/ | Milodiy va hijriy sanalarni aylantirish, ikki taqvimli oy kalendari, Ramazon va hayitlar (taxminiy), shaxsiy sanalar. |
+| Nafas va xotirjamlik | https://oybek2009-chess.github.io/foydali-ilovalar/nafas/ | Yo‘naltirilgan nafas mashqlari (4-7-8, kvadrat va boshqalar), tinchlanish mashqlari, kayfiyat jurnali va statistika. |
+| Oshxona yordamchisi | https://oybek2009-chess.github.io/foydali-ilovalar/oshxona/ | Bir vaqtda bir nechta oshxona taymeri, stakan va qoshiqni grammga aylantirish, harorat, retseptni porsiyaga moslash. |
+| Uy hayvonlari | https://oybek2009-chess.github.io/foydali-ilovalar/hayvon/ | Uy hayvonlari: ovqatlantirish ro‘yxati, emlash va veterinar eslatmalari, vazn grafigi, xarajatlar, parvarish ishlari. |
+| Rasm vositalari | https://oybek2009-chess.github.io/foydali-ilovalar/rasm/ | Rasmni brauzerning o‘zida kichraytirish, siqish, kesish, aylantirish, filtrlar, suv belgisi va ko‘plab rasmlarni birdan ishlash. |
+| Dasturchi vositalari | https://oybek2009-chess.github.io/foydali-ilovalar/dasturchi/ | JSON formatlash, Base64, URL, hash (MD5, SHA), UUID, Unix vaqt, regex sinovchi, matn farqi, son tizimlari, JWT. |
+| Hisob-faktura va chek | https://oybek2009-chess.github.io/foydali-ilovalar/faktura/ | Hisob-faktura, tijorat taklifi, chek va dalolatnoma: QQS, chegirma, summa so‘z bilan, chop etish va hisobotlar. |
+| Oila shajarasi | https://oybek2009-chess.github.io/foydali-ilovalar/shajara/ | Oila shajarasi: interaktiv daraxt, qarindoshlik nomlarini aniqlash, tug‘ilgan kunlar va statistika. |
+| Ilon o‘yini | https://oybek2009-chess.github.io/foydali-ilovalar/ilon/ | Ilon o‘yini: devorli, devorsiz, 10 bosqichli to‘siqli va vaqtga qarshi rejimlar, bonuslar, rekordlar. |
+| Minalar | https://oybek2009-chess.github.io/foydali-ilovalar/minalar/ | Minalar mantiqiy o‘yini: uch daraja va o‘z o‘lchamingiz, taxminsiz taxtalar, maslahat va rekordlar. |
+| Obunalar | https://oybek2009-chess.github.io/foydali-ilovalar/obuna/ | Obuna va doimiy to‘lovlar: keyingi to‘lov sanasi, oylik va yillik jami, kalendar, bekor qilsa qancha tejash. |
+| Uy buyumlari | https://oybek2009-chess.github.io/foydali-ilovalar/buyumlar/ | Uy buyumlari ro‘yxati: kafolat muddati, xona va narx, ta’mir tarixi, kimga qarzga berilgani. |
+| Elektr sarfi | https://oybek2009-chess.github.io/foydali-ilovalar/elektr/ | Qurilmalar bo‘yicha elektr sarfi va narxi, blokli tarif, tejash yo‘llari, hisoblagich ko‘rsatkichlari. |
+| Ish qidirish daftari | https://oybek2009-chess.github.io/foydali-ilovalar/ishqidiruv/ | Ish arizalari bosqichlari, kanban doska, suhbatga tayyorgarlik savollari, xat namunasi va statistika. |
+| Davomat jurnali | https://oybek2009-chess.github.io/foydali-ilovalar/davomat/ | O‘qituvchi va murabbiylar uchun: guruhlar, tezkor davomat, baholar, oylik jadval va ota-onaga hisobot. |
+| Haftalik menyu | https://oybek2009-chess.github.io/foydali-ilovalar/menyu/ | Haftalik ovqat menyusi: o‘zbek taomlari, avtomatik reja, birlashtirilgan xarid ro‘yxati va taxminiy narx. |
+| Matnni ovozli o‘qish | https://oybek2009-chess.github.io/foydali-ilovalar/ovozli/ | Matnni brauzer ovozida o‘qib berish (so‘zlarni belgilab) va ovozdan matn yozish. |
+| Rasm chizish | https://oybek2009-chess.github.io/foydali-ilovalar/chizish/ | Rasm chizish taxtasi: qalam, cho‘tka, shakllar, bo‘yash, qatlamlar, galereya va PNG saqlash. |
+| Pianino | https://oybek2009-chess.github.io/foydali-ilovalar/pianino/ | Ekrandagi pianino: bir nechta tembr, klaviaturadan chalish, yozib olish, kuylarni o‘rganish, akkordlar. |
+| Shashka | https://oybek2009-chess.github.io/foydali-ilovalar/shashka/ | Shashka: rus va xalqaro qoidalar, kompyuterga qarshi uch daraja, ikki kishilik o‘yin, yurishlar tarixi. |
 
 ## Tuzilishi
 
