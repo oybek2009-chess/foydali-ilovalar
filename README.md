@@ -2,7 +2,7 @@
 
 ![Foydali ilovalar](img/muqova-katta.jpg)
 
-O‘zbek tilidagi 22 ta kundalik ilova. Hammasi brauzerda ishlaydi, o‘rnatish shart emas. Ma’lumotlar faqat sizning qurilmangizda (localStorage) saqlanadi.
+O‘zbek tilidagi 37 ta kundalik ilova. Hammasi brauzerda ishlaydi, o‘rnatish shart emas. Ma’lumotlar faqat sizning qurilmangizda (localStorage) saqlanadi.
 
 **Hammasi bitta joyda:** https://oybek2009-chess.github.io/foydali-ilovalar/
 
@@ -30,6 +30,21 @@ O‘zbek tilidagi 22 ta kundalik ilova. Hammasi brauzerda ishlaydi, o‘rnatish 
 | Dars jadvali | https://oybek2009-chess.github.io/foydali-ilovalar/jadval/ | Haftalik dars yoki ish jadvali: hozirgi dars, uy vazifalari, juft/toq hafta. |
 | Kommunal to‘lovlar | https://oybek2009-chess.github.io/foydali-ilovalar/kommunal/ | Elektr, gaz va suv hisoblagich ko‘rsatkichlari, tarif bo‘yicha hisob, to‘lovlar tarixi. |
 | Xarid ro‘yxati | https://oybek2009-chess.github.io/foydali-ilovalar/xarid/ | Narxlari bilan xarid ro‘yxatlari, kategoriyalar, byudjet, shablonlar va narxlar tarixi. |
+| Namoz vaqtlari | https://oybek2009-chess.github.io/foydali-ilovalar/namoz/ | Shahar bo‘yicha besh vaqt namoz, keyingi namozgacha sanoq, oylik jadval, Ramazon rejimi va qibla yo‘nalishi. |
+| Tasbeh va sanagich | https://oybek2009-chess.github.io/foydali-ilovalar/tasbeh/ | Raqamli tasbeh: zikrlar, 33/99 maqsad, namozdan keyingi tasbeh, kunlik tarix va oddiy sanagichlar. |
+| Zakot kalkulyatori | https://oybek2009-chess.github.io/foydali-ilovalar/zakot/ | Mol-mulk bo‘yicha zakot hisobi, oltin va kumush nisobi, fitr sadaqasi, fidya va hawl sanasi. |
+| Ish haqi | https://oybek2009-chess.github.io/foydali-ilovalar/maosh/ | Hisoblangan va qo‘lga tegadigan ish haqi, JShDS va INPS, qo‘shimcha soatlar, ta’til va kasallik puli. |
+| Qarz daftari | https://oybek2009-chess.github.io/foydali-ilovalar/qarz/ | Menga qarzdorlar va mening qarzlarim: qisman to‘lovlar, muddatlar, valyutalar va eslatma matni. |
+| Jamg‘arma maqsadlari | https://oybek2009-chess.github.io/foydali-ilovalar/jamgarma/ | Jamg‘arma maqsadlari: oyiga qancha qo‘yish kerakligi, foizli prognoz, 52 haftalik jamg‘arma va taqsimlash. |
+| Avtomobil daftari | https://oybek2009-chess.github.io/foydali-ilovalar/avto/ | Yoqilg‘i jurnali va haqiqiy sarf, moy almashtirish va sug‘urta eslatmalari, avtomobil xarajatlari. |
+| Tug‘ilgan kunlar | https://oybek2009-chess.github.io/foydali-ilovalar/tugilgan/ | Tug‘ilgan kunlar va yubileylar: qolgan kunlar, kalendar, sovg‘a g‘oyalari va tayyor tabrik matnlari. |
+| Retseptlar | https://oybek2009-chess.github.io/foydali-ilovalar/retsept/ | Retseptlar daftari: porsiyaga moslash, qadam taymerlari, uydagi mahsulotlardan qidirish va pishirish rejimi. |
+| Dorilar jadvali | https://oybek2009-chess.github.io/foydali-ilovalar/dori/ | Dori qabul qilish jadvali: bugungi dozalar, kurs muddati, qoldiq, intizom foizi va oila a’zolari. |
+| Uyqu | https://oybek2009-chess.github.io/foydali-ilovalar/uyqu/ | Qachon yotish kerakligi, uyqu jurnali, uyqu qarzi, haftalik grafik va tinchlantiruvchi oq shovqin. |
+| Mashg‘ulotlar | https://oybek2009-chess.github.io/foydali-ilovalar/sport/ | Mashg‘ulotlar jurnali: mashqlar kutubxonasi, yondashuvlar, dam olish taymeri, shaxsiy rekordlar va progress. |
+| Kitob o‘qish | https://oybek2009-chess.github.io/foydali-ilovalar/kitob/ | Kitoblar ro‘yxati, o‘qish jurnali, tugatish sanasi prognozi, yillik maqsad va iqtiboslar. |
+| Og‘zaki hisob | https://oybek2009-chess.github.io/foydali-ilovalar/matematika/ | Og‘zaki hisob mashqi: to‘rt amal, 60 soniyalik sprint, ko‘paytirish jadvali, xatolar ustida ishlash va profillar. |
+| Shaxmat soati | https://oybek2009-chess.github.io/foydali-ilovalar/shaxmat/ | Ikki o‘yinchi uchun shaxmat soati: tayyor nazoratlar, Fisher va Bronshteyn qo‘shimchasi, o‘yinlar tarixi. |
 
 ## Tuzilishi
 

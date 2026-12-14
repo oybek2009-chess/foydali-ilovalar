@@ -67,6 +67,7 @@ const APPS=[
  ['parol','Parol'],['tmi','Salomatlik'],['hisob','Hisobni bo‘lish'],['matn','Matn vositalari'],
  ['kalkulyator','Kalkulyator'],['sekundomer','Sekundomer va taymer'],['tasodif','Tasodifiy tanlov'],['qrkod','QR-kod'],['kartochka','So‘z kartochkalari'],
  ['yozish','Yozish tezligi'],['kundalik','Kundalik'],['jadval','Dars jadvali'],['kommunal','Kommunal to‘lovlar'],['xarid','Xarid ro‘yxati'],
+ ['namoz','Namoz vaqtlari'],['tasbeh','Tasbeh va sanagich'],['zakot','Zakot kalkulyatori'],['maosh','Ish haqi'],['qarz','Qarz daftari'],['jamgarma','Jamg‘arma maqsadlari'],['avto','Avtomobil daftari'],['tugilgan','Tug‘ilgan kunlar'],['retsept','Retseptlar'],['dori','Dorilar jadvali'],['uyqu','Uyqu'],['sport','Mashg‘ulotlar'],['kitob','Kitob o‘qish'],['matematika','Og‘zaki hisob'],['shaxmat','Shaxmat soati'],
  ['zaxira','Sozlamalar va zaxira']];
 const DESC={
  vazifalar:'Ro‘yxatlar, muddatlar, muhimlik, takrorlanuvchi ishlar',odatlar:'Kunlik odatlar, seriyalar va oylik kalendar',
@@ -80,15 +81,18 @@ const DESC={
  kartochka:'Takrorlash tizimi bilan so‘z yodlash',yozish:'Yozish tezligi testi va natijalar tarixi',
  kundalik:'Kayfiyat, minnatdorchilik, kalendar va statistika',jadval:'Haftalik jadval, hozirgi dars, uy vazifalari',
  kommunal:'Hisoblagichlar, tariflar, to‘lovlar tarixi',xarid:'Narxli xarid ro‘yxati, byudjet, shablonlar',
- zaxira:'Ko‘rinish, zaxira nusxa va ma’lumotlar',bosh:'Barcha ilovalar va bugungi holat'};
+ zaxira:'Ko‘rinish, zaxira nusxa va ma’lumotlar',
+ namoz:'Bomdoddan Xuftongacha, keyingi namozgacha sanoq, oylik jadval, qibla',tasbeh:'Zikrlar, 33/99 maqsad, kunlik tarix, sanagichlar',zakot:'Nisob, 2,5 % zakot, fitr sadaqasi, fidya',maosh:'Hisoblangan va qo‘lga tegadigan maosh, soliq, ta’til puli',qarz:'Kim kimga qarzdor, qisman to‘lovlar, muddatlar',jamgarma:'Maqsadlar, oylik reja, 52 haftalik jamg‘arma',avto:'Yoqilg‘i sarfi, servis eslatmalari, xarajatlar',tugilgan:'Yaqinlashayotgan sanalar, sovg‘alar, tabrik matnlari',retsept:'O‘zbek taomlari, porsiyani hisoblash, pishirish rejimi',dori:'Bugungi dozalar, kurs, qoldiq va eslatma',uyqu:'Uyqu sikllari, jurnal, o‘rtacha davomiylik, oq shovqin',sport:'Yondashuvlar, dam olish taymeri, rekordlar, progress',kitob:'O‘qish jurnali, yillik maqsad, iqtiboslar',matematika:'Misollar, sprint, ko‘paytirish jadvali',shaxmat:'Ikki o‘yinchi soati: Fisher, kechikish, nazoratlar',bosh:'Barcha ilovalar va bugungi holat'};
 const GROUPS=[
- ['Kundalik ishlar',['vazifalar','odatlar','eslatmalar','kundalik','jadval','xarid']],
- ['Pul va hisob-kitob',['xarajatlar','kredit','hisob','kommunal']],
- ['Hisoblagichlar',['kalkulyator','konvertor','sana','tmi']],
- ['Vaqt',['pomodoro','sekundomer']],
- ['O‘rganish',['kartochka','yozish']],
+ ['Kundalik ishlar',['vazifalar','odatlar','eslatmalar','kundalik','jadval','xarid','tugilgan','retsept']],
+ ['Pul va hisob-kitob',['xarajatlar','kredit','hisob','kommunal','maosh','qarz','jamgarma','avto']],
+ ['Hisoblagichlar',['kalkulyator','konvertor','sana']],
+ ['Salomatlik',['tmi','dori','uyqu','sport']],
+ ['Vaqt',['pomodoro','sekundomer','shaxmat']],
+ ['O‘rganish',['kartochka','yozish','kitob','matematika']],
+ ['Ibodat',['namoz','tasbeh','zakot']],
  ['Vositalar',['matn','parol','qrkod','tasodif']]];
-const GCOL=['#ff4f00','#1f8a4c','#1d6fb8','#8e44ad','#b7791f','#0f8a8a'];
+const GCOL=['#ff4f00','#1f8a4c','#1d6fb8','#d63384','#8e44ad','#b7791f','#2b7a4b','#0f8a8a'];
 const groupOf=id=>GROUPS.findIndex(g=>g[1].includes(id));
 const ICONS={
  bosh:'M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z',
@@ -114,6 +118,21 @@ const ICONS={
  jadval:'M3 5h18v14H3z M3 10h18 M9 5v14 M15 5v14',
  kommunal:'M13 2L4 14h7l-1 8 9-12h-7z',
  xarid:'M3 4h2l2.5 11h11L21 7H7 M9 20h.01 M18 20h.01',
+ namoz:'M12 3a6 6 0 1 0 6 9 7 7 0 1 1-6-9z M18 3v4 M16 5h4',
+ tasbeh:'M12 5a2 2 0 1 0 0-.01 M7 7a2 2 0 1 0 0-.01 M17 7a2 2 0 1 0 0-.01 M5 12a2 2 0 1 0 0-.01 M19 12a2 2 0 1 0 0-.01 M7 17a2 2 0 1 0 0-.01 M17 17a2 2 0 1 0 0-.01 M12 19v3 M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z',
+ zakot:'M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z M9 12l2 2 4-4',
+ maosh:'M3 6h18v12H3z M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M6 9h.01 M18 15h.01',
+ qarz:'M4 4h12a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2z M8 8h6 M8 12h6 M8 16h3 M20 8v10',
+ jamgarma:'M5 11a7 6 0 0 1 13-2h2v4h-2a7 6 0 0 1-3 3v3h-3v-2H9v2H6v-3.5A6 6 0 0 1 5 11z M15 10h.01 M9 6.5a3 3 0 0 1 5-1',
+ avto:'M5 16h14 M3 16v-4l2-5h14l2 5v4 M3 12h18 M7 16v2 M17 16v2 M7 14h.01 M17 14h.01',
+ tugilgan:'M4 21h16 M5 21v-8h14v8 M5 16c2 1 3-1 4.7 0s2.6 1 4.6 0 3 1 4.7 0 M12 13V9 M12 6a1 1 0 0 1 0-3',
+ retsept:'M6 13a6 4 0 0 0 12 0z M4 13h16 M9 21h6 M12 17v4 M9 9c0-2 2-2 2-4 M13 9c0-2 2-2 2-4',
+ dori:'M10.5 3.5a5 5 0 0 1 7 7l-7 7a5 5 0 0 1-7-7z M7 7l10 10',
+ uyqu:'M20 14a8 8 0 1 1-10-10 7 7 0 0 0 10 10z M15 4h4l-4 4h4',
+ sport:'M3 10v4 M6 7v10 M18 7v10 M21 10v4 M6 12h12',
+ kitob:'M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z',
+ matematika:'M5 7h5 M7.5 4.5v5 M14 7h5 M5 16.5l4 4 M9 16.5l-4 4 M14 16h5 M14 19.5h5',
+ shaxmat:'M9 20h6 M8 20l1-6h6l1 6 M9 14c-1-2-1-4 0-5h6c1 1 1 3 0 5 M10 9V6h4v3 M12 3v3',
  zaxira:'M4 6h9 M17 6h3 M4 12h3 M11 12h9 M4 18h11 M19 18h1 M15 4v4 M9 10v4 M17 16v4',
  star:'M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z',
  search:'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14z M21 21l-4.5-4.5',
@@ -176,8 +195,8 @@ let clockT=null;
 const summ=id=>{const d=DEF[id];if(d&&d.summary){try{const s=d.summary();if(s)return s}catch(e){}}return{value:'',label:''}};
 function card(id){const s=summ(id),gi=groupOf(id),fav=PREF.fav.includes(id);
   return`<div class="dcard" style="--g:${GCOL[gi]||'var(--acc)'}"><a href="${hrefOf(id)}" class="dlink"><span class="dic">${icon(id,22)}</span><b>${esc(titleOf(id))}</b><span class="dd">${esc(DESC[id]||'')}</span><span class="v">${esc(s.value)}</span><span class="l">${esc(s.label)}</span></a><button class="dfav${fav?' on':''}" data-fav="${id}" aria-pressed="${fav}" aria-label="${fav?'Sevimlilardan olish':'Sevimlilarga qo‘shish'}" title="${fav?'Sevimlilardan olish':'Sevimlilarga qo‘shish'}">${icon('star',18)}</button></div>`}
-app('bosh',{init(el){el.innerHTML=`<div class="hero"><div><h2 id="bosh-hi"></h2><p class="sub" id="bosh-d"></p></div><div class="clock mono" id="bosh-c" aria-label="Hozirgi vaqt"></div></div>
-  <div class="dsearch">${icon('search',20)}<input id="bosh-q" placeholder="22 ta ilova ichidan qidiring: masalan, kredit, parol, vaqt…" autocomplete="off" aria-label="Ilova qidirish"><kbd>/</kbd></div>
+app('bosh',{init(el){el.innerHTML=`<div class="hero"><div><h2 id="bosh-hi"></h2><p class="sub" id="bosh-d"></p></div><div class="sb-wrap"><div class="clock mono" id="bosh-c" aria-label="Hozirgi vaqt — katta soatni ochish"></div><div class="sb-btns"><button type="button" class="ghost sm" id="sb-big" title="Soatni kattalashtirish">Kattalashtirish</button><button type="button" class="ghost sm" id="sb-set" title="Soat uslubi, shrifti va foni">Soat uslubi</button></div></div></div>
+  <div class="dsearch">${icon('search',20)}<input id="bosh-q" placeholder="37 ta ilova ichidan qidiring: masalan, kredit, parol, vaqt…" autocomplete="off" aria-label="Ilova qidirish"><kbd>/</kbd></div>
   <div class="row tight" id="bosh-f" style="margin:12px 0 4px"></div>
   <div id="bosh-g"></div>
   <div class="tips"><span>${icon('key',16)} Tez o‘tish: <kbd>Ctrl</kbd>+<kbd>K</kbd></span><span>Barcha tugmalar: <kbd>?</kbd></span><span>Ilovalar orasida: <kbd>Alt</kbd>+<kbd>←</kbd> <kbd>→</kbd></span><span>Ko‘rinishni o‘zgartirish: <a href="#zaxira">Sozlamalar</a></span></div>`;
@@ -186,9 +205,9 @@ app('bosh',{init(el){el.innerHTML=`<div class="hero"><div><h2 id="bosh-hi"></h2>
   $('bosh-q').addEventListener('keydown',e=>{if(e.key=='Enter'){const a=el.querySelector('#bosh-g .dlink');if(a){e.preventDefault();a.click()}}if(e.key=='Escape'){e.target.value='';this.draw()}});
   $('bosh-f').addEventListener('click',e=>{const b=e.target.closest('[data-gf]');if(b){this._g=+b.dataset.gf;this.draw()}});
   $('bosh-g').addEventListener('click',e=>{const b=e.target.closest('[data-fav]');if(b){e.preventDefault();toggleFav(b.dataset.fav);this.draw()}})},
- tick(){const n=new Date();const c=$('bosh-c');if(c)c.textContent=pad(n.getHours())+':'+pad(n.getMinutes())+':'+pad(n.getSeconds())},
+ tick(){const n=new Date();const c=$('bosh-c');if(!c)return;if(window.FI&&FI.clock)FI.clock.paint(c,n);else c.textContent=pad(n.getHours())+':'+pad(n.getMinutes())+':'+pad(n.getSeconds())},
  onShow(){const h=new Date().getHours();$('bosh-hi').textContent=h<5?'Xayrli tun':h<11?'Xayrli tong':h<17?'Xayrli kun':'Xayrli kech';$('bosh-d').textContent='Bugun '+fdate(new Date(),true);
-  this.tick();clearInterval(clockT);clockT=setInterval(()=>this.tick(),1000);this.draw()},
+  if(window.FI&&FI.clock)FI.clock.home();this.tick();clearInterval(clockT);clockT=setInterval(()=>this.tick(),1000);this.draw()},
  onHide(){clearInterval(clockT)},
  draw(){const q=($('bosh-q').value||'').toLowerCase().trim();const all=APPS.map(a=>a[0]).filter(id=>id!='bosh'&&id!='zaxira');
   $('bosh-f').innerHTML=[['Hammasi',0]].concat(GROUPS.map((g,i)=>[g[0],i+1])).map(([t,i])=>`<button class="chip${this._g==i?' on':''}" data-gf="${i}">${i?`<i class="gdot" style="background:${GCOL[i-1]}"></i>`:''}${esc(t)}</button>`).join('');
@@ -213,6 +232,7 @@ app('zaxira',{init(el){el.innerHTML=`<div class="head"><div><h2>Sozlamalar va za
    <div class="srow"><div><b>Mavzu</b><span class="muted small">Avto — qurilma sozlamasiga ko‘ra</span></div><div class="seg" data-p="theme">${[['auto','Avto'],['light','Yorug‘'],['dark','Qorong‘i']].map(([v,t])=>`<button data-v="${v}" class="${PREF.theme==v?'on':''}">${t}</button>`).join('')}</div></div>
    <div class="srow"><div><b>Urg‘u rangi</b><span class="muted small">Tugmalar va belgilar rangi</span></div><div class="sw" data-p="accent">${ACCENTS.map(([c,t])=>`<button data-v="${c}" class="${PREF.accent==c?'on':''}" style="--c:${c}" aria-label="${t}" title="${t}"></button>`).join('')}</div></div>
    <div class="srow"><div><b>Shrift o‘lchami</b><span class="muted small">Butun sahifa kattaligi</span></div><div class="seg" data-p="scale">${SCALES.map(([v,t])=>`<button data-v="${v}" class="${PREF.scale==v?'on':''}">${t}</button>`).join('')}</div></div>
+   <div class="srow"><div><b>Soat</b><span class="muted small">Bosh sahifadagi soat: uslub, shrift, mayin fon, katta rejim</span></div><div class="row tight"><button class="ghost sm" type="button" onclick="FI.clock&&FI.clock.settings()">Soat sozlamalari</button><button class="ghost sm" type="button" onclick="FI.clock&&FI.clock.open()">Katta soat</button></div></div>
    <div class="srow"><div><b>Animatsiyalar</b><span class="muted small">O‘chirilsa, harakatlar darhol bo‘ladi</span></div><label class="ck"><input type="checkbox" id="zx-mo" ${PREF.motion?'checked':''}>Yoqilgan</label></div>
    <div class="srow"><div><b>Sevimlilar</b><span class="muted small">${PREF.fav.length?PREF.fav.map(titleOf).map(esc).join(', '):'Bosh sahifadagi yulduzcha bilan qo‘shing'}</span></div><div class="row tight"><button class="ghost sm" id="zx-fc" ${PREF.fav.length?'':'disabled'}>Tozalash</button><button class="ghost sm" id="zx-rc">So‘nggilarni tozalash</button></div></div>
    <div class="row"><button class="ghost sm" id="zx-ur">Ko‘rinishni asliga qaytarish</button></div>`};
@@ -223,7 +243,7 @@ app('zaxira',{init(el){el.innerHTML=`<div class="head"><div><h2>Sozlamalar va za
     if(e.target.id=='zx-ur'){const keep={fav:PREF.fav,recent:PREF.recent};PREF=Object.assign({},PREF_DEF,keep);savePref();applyPrefs();renderNav();ui();toast('Ko‘rinish asliga qaytarildi')}});
   $('zx-ui').addEventListener('change',e=>{if(e.target.id=='zx-mo')setPref('motion',e.target.checked)});
   const dump=()=>{const o={};S.keys().forEach(k=>o[k]=S.get(k,null));return o};
-  const NAMES={tasks:'Vazifalar',tasks2:'Vazifalar',habits:'Odatlar',habits2:'Odatlar',exp:'Moliya (eski)',fin2:'Moliya',pomo:'Pomodoro (eski)',pomo2:'Pomodoro',rates:'Valyuta kurslari (eski)',ktype:'Konvertor (eski)',konv2:'Konvertor',kredit:'Kredit (eski)',kredit2:'Kredit va omonat',birth:'Tug‘ilgan sana',sana2:'Yosh va sana',notes:'Eslatmalar (eski)',notes2:'Eslatmalar',parol2:'Parol sozlamalari',bmi:'TMI (eski)',tmi2:'Salomatlik',hisob2:'Hisobni bo‘lish',text:'Matn (eski)',matn2:'Matn vositalari',kalk:'Kalkulyator',sekund:'Sekundomer',tasodif:'Tasodifiy tanlov',qrkod:'QR-kod',kartochka:'So‘z kartochkalari',yozish:'Yozish tezligi',kundalik:'Kundalik',jadval:'Dars jadvali',kommunal:'Kommunal to‘lovlar',xarid:'Xarid ro‘yxati',ui:'Ko‘rinish sozlamalari'};
+  const NAMES={soat:'Soat sozlamalari',soat_rasm:'Soat fon rasmi',tasks:'Vazifalar',tasks2:'Vazifalar',habits:'Odatlar',habits2:'Odatlar',exp:'Moliya (eski)',fin2:'Moliya',pomo:'Pomodoro (eski)',pomo2:'Pomodoro',rates:'Valyuta kurslari (eski)',ktype:'Konvertor (eski)',konv2:'Konvertor',kredit:'Kredit (eski)',kredit2:'Kredit va omonat',birth:'Tug‘ilgan sana',sana2:'Yosh va sana',notes:'Eslatmalar (eski)',notes2:'Eslatmalar',parol2:'Parol sozlamalari',bmi:'TMI (eski)',tmi2:'Salomatlik',hisob2:'Hisobni bo‘lish',text:'Matn (eski)',matn2:'Matn vositalari',kalk:'Kalkulyator',sekund:'Sekundomer',tasodif:'Tasodifiy tanlov',qrkod:'QR-kod',kartochka:'So‘z kartochkalari',yozish:'Yozish tezligi',kundalik:'Kundalik',jadval:'Dars jadvali',kommunal:'Kommunal to‘lovlar',xarid:'Xarid ro‘yxati',ui:'Ko‘rinish sozlamalari'};APPS.forEach(a=>{if(!NAMES[a[0]])NAMES[a[0]]=a[1]});
   const list=()=>{const ks=S.keys().sort((a,b)=>(NAMES[a]||a).localeCompare(NAMES[b]||b));let tot=0;const rows=ks.map(k=>{let n=0;try{n=(localStorage.getItem(PREFIX+k)||'').length}catch(e){}tot+=n;return`<tr><td>${esc(NAMES[k]||k)}<br><span class="mono tiny muted">${esc(k)}</span></td><td class="n">${num(n/1024,1)} KB</td><td><button class="x" data-k="${esc(k)}" aria-label="O‘chirish">×</button></td></tr>`}).join('');$('zx-l').innerHTML=ks.length?`<tr><th>Bo‘lim</th><th class="n">Hajmi</th><th></th></tr>${rows}<tr><td><b>Jami</b></td><td class="n"><b>${num(tot/1024,1)} KB</b></td><td></td></tr>`:'<tr><td class="muted">Hozircha hech narsa saqlanmagan.</td></tr>';$('zx-s').textContent=ks.length+' ta bo‘lim · '+num(tot/1024,1)+' KB'};
   const payload=()=>JSON.stringify({app:'foydali-ilovalar',v:3,at:new Date().toISOString(),data:dump()});
   $('zx-c').onclick=e=>copy(payload(),e.target);
@@ -238,7 +258,7 @@ app('zaxira',{init(el){el.innerHTML=`<div class="head"><div><h2>Sozlamalar va za
  onShow(){this._list&&this._list();this._ui&&this._ui()}});
 
 /* ---- klaviatura yordami ---- */
-function keyHelp(){if(document.querySelector('.modal'))return;const rows=[['Ctrl + K  yoki  /','Ilova yoki buyruq qidirish'],['?','Shu oyna'],['Alt + ←  /  Alt + →','Oldingi / keyingi ilova'],['Alt + H','Bosh sahifa'],['Esc','Oynani yopish, qidiruvni tozalash'],['Enter','Shakllarni yuborish, qidiruvdagi birinchi natijani ochish']];
+function keyHelp(){if(document.querySelector('.modal'))return;const rows=[['Ctrl + K  yoki  /','Ilova yoki buyruq qidirish'],['?','Shu oyna'],['Alt + ←  /  Alt + →','Oldingi / keyingi ilova'],['Alt + H','Bosh sahifa'],['Esc','Oynani yopish, qidiruvni tozalash'],['F  /  S','Katta soatda: to‘liq ekran / sozlamalar'],['Enter','Shakllarni yuborish, qidiruvdagi birinchi natijani ochish']];
   modal('Klaviatura tugmalari',`<table class="keys">${rows.map(([k,t])=>`<tr><td>${k.split('  ').map(x=>x.includes('/')||x.includes('yoki')?`<span class="muted small">${esc(x)}</span>`:x.split(' + ').map(y=>`<kbd>${esc(y)}</kbd>`).join(' + ')).join(' ')}</td><td>${esc(t)}</td></tr>`).join('')}</table><p class="muted small" style="margin-bottom:0">Ko‘p ilovalarning o‘z tugmalari bor: Pomodoro va Sekundomerda <kbd>Space</kbd> — boshlash/pauza, Kalkulyatorda raqamlar va amallar, Kartochkalarda <kbd>1</kbd>–<kbd>4</kbd> baholash.</p>`)}
 
 /* ---- tez o‘tish oynasi (Ctrl+K) ---- */
@@ -246,6 +266,7 @@ const COMMANDS=[
  {t:'Mavzu: qorong‘i',d:'Ko‘rinish',run:()=>setPref('theme','dark')},{t:'Mavzu: yorug‘',d:'Ko‘rinish',run:()=>setPref('theme','light')},{t:'Mavzu: avto',d:'Ko‘rinish',run:()=>setPref('theme','auto')},
  {t:'Shriftni kattalashtirish',d:'Ko‘rinish',run:()=>{const i=SCALES.findIndex(s=>s[0]==PREF.scale);setPref('scale',SCALES[Math.min(SCALES.length-1,i+1)][0])}},
  {t:'Shriftni kichraytirish',d:'Ko‘rinish',run:()=>{const i=SCALES.findIndex(s=>s[0]==PREF.scale);setPref('scale',SCALES[Math.max(0,i-1)][0])}},
+ {t:'Katta soat',d:'Soat · to‘liq ekran',run:()=>setTimeout(()=>window.FI.clock&&FI.clock.open(),50)},{t:'Soat uslubi va foni',d:'Soat · shrift, fon',run:()=>setTimeout(()=>window.FI.clock&&FI.clock.settings(),50)},
  {t:'Klaviatura tugmalari',d:'Yordam',run:()=>setTimeout(keyHelp,50)}];
 function palette(){if(document.querySelector('.modal'))return;const box=document.createElement('div');box.className='pal';box.innerHTML='<input id="fi-pq" placeholder="Ilova yoki buyruq nomini yozing…" autocomplete="off"><ul id="fi-pl"></ul><p class="muted tiny" style="margin:10px 0 0"><kbd>↑</kbd> <kbd>↓</kbd> tanlash · <kbd>Enter</kbd> ochish · <kbd>Esc</kbd> yopish</p>';let sel=0,items=[];
   const draw=()=>{const q=box.querySelector('#fi-pq').value.toLowerCase().trim();
