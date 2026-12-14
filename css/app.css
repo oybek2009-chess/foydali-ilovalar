@@ -336,3 +336,18 @@ body.sb-lock{overflow:hidden}
 @media(max-width:330px){nav.open .grp-b{grid-template-columns:minmax(0,1fr)}}
 
 @media(max-width:600px){.keys td:first-child{white-space:normal}.keys kbd{white-space:nowrap;display:inline-block;margin:1px 0}}
+
+/* ====== Aylantirish chizig‘i (scrollbar): ingichka, yumaloq, mavzuga mos ====== */
+:root{--sbar:color-mix(in srgb,var(--ink) 22%,transparent);--sbar-h:color-mix(in srgb,var(--ink) 38%,transparent)}
+@supports not selector(::-webkit-scrollbar){*{scrollbar-width:thin;scrollbar-color:var(--sbar) transparent}}
+::-webkit-scrollbar{width:10px;height:10px;background:transparent}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--sbar);border-radius:10px;border:3px solid transparent;background-clip:padding-box;min-height:40px}
+::-webkit-scrollbar-thumb:hover{background:var(--sbar-h);background-clip:padding-box;border-width:2px}
+::-webkit-scrollbar-thumb:active{background:var(--acc);background-clip:padding-box;border-width:2px}
+::-webkit-scrollbar-button{display:none;width:0;height:0}
+::-webkit-scrollbar-corner{background:transparent}
+html{scrollbar-gutter:stable}
+nav::-webkit-scrollbar{width:6px}
+nav::-webkit-scrollbar-thumb{border-width:1px;background:transparent;background-clip:padding-box}
+nav:hover::-webkit-scrollbar-thumb{background:var(--sbar);background-clip:padding-box}
