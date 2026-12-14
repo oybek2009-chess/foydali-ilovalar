@@ -69,6 +69,7 @@ const APPS=[
  ['yozish','Yozish tezligi'],['kundalik','Kundalik'],['jadval','Dars jadvali'],['kommunal','Kommunal to‘lovlar'],['xarid','Xarid ro‘yxati'],
  ['namoz','Namoz vaqtlari'],['tasbeh','Tasbeh va sanagich'],['zakot','Zakot kalkulyatori'],['maosh','Ish haqi'],['qarz','Qarz daftari'],['jamgarma','Jamg‘arma maqsadlari'],['avto','Avtomobil daftari'],['tugilgan','Tug‘ilgan kunlar'],['retsept','Retseptlar'],['dori','Dorilar jadvali'],['uyqu','Uyqu'],['sport','Mashg‘ulotlar'],['kitob','Kitob o‘qish'],['matematika','Og‘zaki hisob'],['shaxmat','Shaxmat soati'],
  ['hujjat','Hujjat namunalari'],['rang','Rang vositalari'],['asboblar','O‘lchov asboblari'],['qurilish','Qurilish kalkulyatori'],['savdo','Savdo daftari'],['suv','Suv ichish'],['homila','Homiladorlik'],['baho','Baholar'],['sudoku','Sudoku'],['xatm','Qur’on xatmi'],
+ ['sayohat','Sayohat rejasi'],['toy','To‘y va tadbir'],['ijara','Ijara daftari'],['gul','Gullar parvarishi'],['ishvaqti','Ish vaqti hisobi'],['diktofon','Diktofon'],['metronom','Metronom va tyuner'],['test','Test tuzish'],['xotira','Xotira o‘yini'],['xo','X va O'],
  ['zaxira','Sozlamalar va zaxira']];
 const DESC={
  vazifalar:'Ro‘yxatlar, muddatlar, muhimlik, takrorlanuvchi ishlar',odatlar:'Kunlik odatlar, seriyalar va oylik kalendar',
@@ -83,18 +84,20 @@ const DESC={
  kundalik:'Kayfiyat, minnatdorchilik, kalendar va statistika',jadval:'Haftalik jadval, hozirgi dars, uy vazifalari',
  kommunal:'Hisoblagichlar, tariflar, to‘lovlar tarixi',xarid:'Narxli xarid ro‘yxati, byudjet, shablonlar',
  zaxira:'Ko‘rinish, zaxira nusxa va ma’lumotlar',
+ sayohat:'Marshrut, yuklar ro‘yxati, byudjet, hujjatlar',toy:'Mehmonlar, stollar, byudjet, osh hisobi, taklifnoma',ijara:'Ijara to‘lovlari, qarzdorlik, hisoblagichlar, daromad',gul:'Sug‘orish, o‘g‘itlash, bugungi ishlar, tarix',ishvaqti:'Taymer, loyihalar, haftalik jadval, hisob-faktura',diktofon:'Ovoz yozish, belgilar, tezlik, saqlash',metronom:'Aniq metronom, ritm, tyuner, mashq jurnali',test:'Savollar, javob turlari, test topshirish, natijalar',xotira:'Juftlik, ketma-ketlik, raqamlar o‘yinlari',xo:'Kompyuter bilan, ikki kishi, katta taxta',
  hujjat:'Ariza, tushuntirish xati, ishonchnoma, tilxat',rang:'HEX/RGB/HSL, palitralar, kontrast, gradient',asboblar:'Chizg‘ich, daraja, kompas, shovqin o‘lchagich',qurilish:'Sotix, g‘isht, beton, kafel, bo‘yoq, smeta',savdo:'Tovarlar, ombor, sotuv, foyda, nasiya',suv:'Kunlik me’yor, stakanlar, eslatma, tarix',homila:'Tug‘ish sanasi, haftalar, tepish va to‘lg‘oq hisobi',baho:'O‘rtacha ball, GPA, chorak va semestr',sudoku:'4 daraja, qalamcha, maslahat, kunlik jumboq',xatm:'O‘qish rejasi, juzlar, kunlik sahifa, guruh xatmi',
  namoz:'Bomdoddan Xuftongacha, keyingi namozgacha sanoq, oylik jadval, qibla',tasbeh:'Zikrlar, 33/99 maqsad, kunlik tarix, sanagichlar',zakot:'Nisob, 2,5 % zakot, fitr sadaqasi, fidya',maosh:'Hisoblangan va qo‘lga tegadigan maosh, soliq, ta’til puli',qarz:'Kim kimga qarzdor, qisman to‘lovlar, muddatlar',jamgarma:'Maqsadlar, oylik reja, 52 haftalik jamg‘arma',avto:'Yoqilg‘i sarfi, servis eslatmalari, xarajatlar',tugilgan:'Yaqinlashayotgan sanalar, sovg‘alar, tabrik matnlari',retsept:'O‘zbek taomlari, porsiyani hisoblash, pishirish rejimi',dori:'Bugungi dozalar, kurs, qoldiq va eslatma',uyqu:'Uyqu sikllari, jurnal, o‘rtacha davomiylik, oq shovqin',sport:'Yondashuvlar, dam olish taymeri, rekordlar, progress',kitob:'O‘qish jurnali, yillik maqsad, iqtiboslar',matematika:'Misollar, sprint, ko‘paytirish jadvali',shaxmat:'Ikki o‘yinchi soati: Fisher, kechikish, nazoratlar',bosh:'Barcha ilovalar va bugungi holat'};
 const GROUPS=[
- ['Kundalik ishlar',['vazifalar','odatlar','eslatmalar','kundalik','jadval','xarid','tugilgan','retsept']],
- ['Pul va hisob-kitob',['xarajatlar','kredit','hisob','kommunal','maosh','qarz','jamgarma','avto','savdo']],
+ ['Kundalik ishlar',['vazifalar','odatlar','eslatmalar','kundalik','jadval','xarid','tugilgan','retsept','sayohat','toy','gul']],
+ ['Pul va hisob-kitob',['xarajatlar','kredit','hisob','kommunal','maosh','qarz','jamgarma','avto','savdo','ijara']],
  ['Hisoblagichlar',['kalkulyator','konvertor','sana','qurilish']],
  ['Salomatlik',['tmi','dori','uyqu','sport','suv','homila']],
- ['Vaqt',['pomodoro','sekundomer','shaxmat']],
- ['O‘rganish',['kartochka','yozish','kitob','matematika','baho','sudoku']],
+ ['Vaqt',['pomodoro','sekundomer','shaxmat','ishvaqti']],
+ ['O‘rganish',['kartochka','yozish','kitob','matematika','baho','test']],
+ ['O‘yinlar',['sudoku','xotira','xo']],
  ['Ibodat',['namoz','tasbeh','zakot','xatm']],
- ['Vositalar',['matn','parol','qrkod','tasodif','hujjat','rang','asboblar']]];
-const GCOL=['#ff4f00','#1f8a4c','#1d6fb8','#d63384','#8e44ad','#b7791f','#2b7a4b','#0f8a8a'];
+ ['Vositalar',['matn','parol','qrkod','tasodif','hujjat','rang','asboblar','diktofon','metronom']]];
+const GCOL=['#ff4f00','#1f8a4c','#1d6fb8','#d63384','#8e44ad','#b7791f','#2b7a4b','#c0392b','#0f8a8a'];
 const groupOf=id=>GROUPS.findIndex(g=>g[1].includes(id));
 const ICONS={
  bosh:'M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z',
@@ -144,12 +147,26 @@ const ICONS={
  homila:'M12 7a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z M9 22v-6l-1-4a4 4 0 0 1 4-4h0a4 4 0 0 1 3.5 2.2c1.6.6 2.5 2.1 2.5 3.8 0 2.2-1.8 4-4 4h-1v4',
  baho:'M3 9l9-5 9 5-9 5z M7 11.5V16c0 1.5 2.5 3 5 3s5-1.5 5-3v-4.5 M21 9v5',
  sudoku:'M4 4h16v16H4z M9.3 4v16 M14.7 4v16 M4 9.3h16 M4 14.7h16',
+ sayohat:'M3 20h18 M6 16l3-9 4 5 3-3 3 7 M16 5a2 2 0 1 0 0 .01',
+ toy:'M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 11c0 5.5-7 10-7 10z M9 11h6',
+ ijara:'M3 11l9-7 9 7 M5 10v10h14V10 M10 20v-5h4v5 M15 8h.01',
+ gul:'M12 21v-8 M12 13c-4 0-6-3-6-7 4 0 6 3 6 7z M12 13c4 0 6-3 6-7-4 0-6 3-6 7z M7 21h10',
+ ishvaqti:'M12 21a8 8 0 1 0 0-16 8 8 0 0 0 0 16z M12 9v4l3 2 M10 2h4 M19 5l1.5-1.5',
+ diktofon:'M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z M5 11a7 7 0 0 0 14 0 M12 18v3 M9 21h6',
+ metronom:'M8 3h8l4 18H4z M12 15L17 5 M7 15h10',
+ test:'M9 4h6v3H9z M6 5H5v16h14V5h-1 M8 12l2 2 4-4 M8 17h8',
+ xotira:'M4 4h7v7H4z M13 4h7v7h-7z M4 13h7v7H4z M13 13h7v7h-7z M16.5 7.5h.01 M7.5 16.5h.01',
+ xo:'M4 4l6 6 M10 4l-6 6 M17 14a3 3 0 1 0 0 .01 M4 14h16 M12 3v18',
  xatm:'M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z M4 19V5 M8 7h6 M8 10h4 M15.5 13l-1.5 1.5 1.5 1.5',
  zaxira:'M4 6h9 M17 6h3 M4 12h3 M11 12h9 M4 18h11 M19 18h1 M15 4v4 M9 10v4 M17 16v4',
  star:'M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z',
  search:'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14z M21 21l-4.5-4.5',
  key:'M3 7h18v10H3z M7 11h1 M11 11h1 M15 11h1 M7 14h10',
  up:'M12 19V5 M5 12l7-7 7 7',
+ info:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 11v5 M12 8h.01',
+ link:'M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1 M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1',
+ copyi:'M9 9h11v11H9z M5 15H4V4h11v1',
+ trash:'M4 7h16 M9 7V4h6v3 M6 7l1 13h10l1-13',
  chev:'M9 6l6 6-6 6'};
 const icon=(id,sz,cls)=>`<svg class="ic${cls?' '+cls:''}" viewBox="0 0 24 24" width="${sz||20}" height="${sz||20}" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${ICONS[id]||ICONS.bosh}"/></svg>`;
 const titleOf=id=>(APPS.find(a=>a[0]==id)||[id,id])[1];
@@ -173,7 +190,7 @@ function applyPrefs(){const r=document.documentElement;
 applyPrefs();
 function setPref(k,v){PREF[k]=v;savePref();applyPrefs();renderNav()}
 function toggleFav(id){const f=PREF.fav.slice();const i=f.indexOf(id);if(i<0)f.push(id);else f.splice(i,1);PREF.fav=f;savePref();renderNav();toast(i<0?`"${titleOf(id)}" sevimlilarga qo‘shildi`:`"${titleOf(id)}" sevimlilardan olindi`);return i<0}
-function pushRecent(id){if(id=='bosh'||id=='zaxira')return;PREF.recent=[id].concat(PREF.recent.filter(x=>x!=id)).slice(0,6);savePref()}
+function pushRecent(id){if(id=='bosh'||id=='zaxira')return;PREF.recent=[id].concat(PREF.recent.filter(x=>x!=id)).slice(0,6);const u=Object.assign({},PREF.use||{});u[id]=(u[id]||0)+1;PREF.use=u;const d=Object.assign({},PREF.days||{}),t=ds(new Date());d[t]=(d[t]||0)+1;const ks=Object.keys(d).sort();while(ks.length>60)delete d[ks.shift()];PREF.days=d;savePref()}
 
 /* ---- menyu ---- */
 let navQ='';
@@ -202,7 +219,7 @@ function route(){let h=location.hash.slice(1);if(!APPS.some(a=>a[0]==h))h='bosh'
   const sec=$(h);
   if(!inited[h]){inited[h]=true;const d=DEF[h];if(d&&d.init){try{d.init(sec)}catch(e){console.error(e);sec.innerHTML=`<div class="err"><b>Bu ilovani ochishda xato yuz berdi.</b><br><span class="mono tiny">${esc(e.message)}</span></div>`}}else if(!d)sec.innerHTML='<div class="err">Ilova yuklanmadi.</div>'}
   if(DEF[h]&&DEF[h].onShow)try{DEF[h].onShow()}catch(e){console.error(e)}
-  cur=h;pushRecent(h);renderNav();document.title=(h=='bosh'?'':titleOf(h)+' · ')+'Foydali ilovalar';
+  cur=h;pushRecent(h);renderNav();abar(h);document.title=(h=='bosh'?'':titleOf(h)+' · ')+'Foydali ilovalar';
   const on=$$('nav a.on')[0];if(on&&innerWidth<860)on.scrollIntoView({block:'nearest',inline:'center'});
   if(window.scrollY>200)window.scrollTo(0,0)}
 
@@ -212,7 +229,8 @@ const summ=id=>{const d=DEF[id];if(d&&d.summary){try{const s=d.summary();if(s)re
 function card(id){const s=summ(id),gi=groupOf(id),fav=PREF.fav.includes(id);
   return`<div class="dcard" style="--g:${GCOL[gi]||'var(--acc)'}"><a href="${hrefOf(id)}" class="dlink"><span class="dic">${icon(id,22)}</span><b>${esc(titleOf(id))}</b><span class="dd">${esc(DESC[id]||'')}</span><span class="v">${esc(s.value)}</span><span class="l">${esc(s.label)}</span></a><button class="dfav${fav?' on':''}" data-fav="${id}" aria-pressed="${fav}" aria-label="${fav?'Sevimlilardan olish':'Sevimlilarga qo‘shish'}" title="${fav?'Sevimlilardan olish':'Sevimlilarga qo‘shish'}">${icon('star',18)}</button></div>`}
 app('bosh',{init(el){el.innerHTML=`<div class="hero"><div><h2 id="bosh-hi"></h2><p class="sub" id="bosh-d"></p></div><div class="sb-wrap"><div class="clock mono" id="bosh-c" aria-label="Hozirgi vaqt — katta soatni ochish"></div><div class="sb-btns"><button type="button" class="ghost sm" id="sb-big" title="Soatni kattalashtirish">Kattalashtirish</button><button type="button" class="ghost sm" id="sb-set" title="Soat uslubi, shrifti va foni">Soat uslubi</button></div></div></div>
-  <div class="dsearch">${icon('search',20)}<input id="bosh-q" placeholder="47 ta ilova ichidan qidiring: masalan, kredit, parol, vaqt…" autocomplete="off" aria-label="Ilova qidirish"><kbd>/</kbd></div>
+  <div class="dsearch">${icon('search',20)}<input id="bosh-q" placeholder="57 ta ilova ichidan qidiring: masalan, kredit, parol, vaqt…" autocomplete="off" aria-label="Ilova qidirish"><kbd>/</kbd></div>
+  <div class="dstats" id="bosh-st" aria-label="Umumiy holat"></div>
   <div class="row tight" id="bosh-f" style="margin:12px 0 4px"></div>
   <div id="bosh-g"></div>
   <div class="tips"><span>${icon('key',16)} Tez o‘tish: <kbd>Ctrl</kbd>+<kbd>K</kbd></span><span>Barcha tugmalar: <kbd>?</kbd></span><span>Ilovalar orasida: <kbd>Alt</kbd>+<kbd>←</kbd> <kbd>→</kbd></span><span>Ko‘rinishni o‘zgartirish: <a href="#zaxira">Sozlamalar</a></span></div>`;
@@ -226,6 +244,8 @@ app('bosh',{init(el){el.innerHTML=`<div class="hero"><div><h2 id="bosh-hi"></h2>
   if(window.FI&&FI.clock)FI.clock.home();this.tick();clearInterval(clockT);clockT=setInterval(()=>this.tick(),1000);this.draw()},
  onHide(){clearInterval(clockT)},
  draw(){const q=($('bosh-q').value||'').toLowerCase().trim();const all=APPS.map(a=>a[0]).filter(id=>id!='bosh'&&id!='zaxira');
+  {const all2=APPS.length-2,u=PREF.use||{},top=Object.keys(u).filter(id=>DESC[id]&&groupOf(id)>=0).sort((a,b)=>u[b]-u[a]).slice(0,5),dd=PREF.days||{},td=dd[ds(new Date())]||0;let wk=0;for(let k=0;k<7;k++)wk+=dd[ds(addD(new Date(),-k))]||0;const used=Object.keys(u).filter(id=>DESC[id]).length;
+   $('bosh-st').innerHTML=`<div class="ds"><b>${all2}</b><span>ilova, ${GROUPS.length} guruh</span></div><div class="ds"><b>${used}</b><span>tasi ishlatilgan</span></div><div class="ds"><b>${td}</b><span title="Bugun ochilgan ilovalar">bugun · 7 kun: ${wk}</span></div><div class="ds"><b>${PREF.fav.length}</b><span>sevimli</span></div><div class="ds"><b>${kb(totalSize())}</b><span>yozuvlar hajmi</span></div>`+(top.length&&!this._g&&!q?`<div class="ds-top"><span class="muted small">Ko‘p ishlatiladi:</span>${top.map(id=>`<a class="chip" href="${hrefOf(id)}" style="--g:${GCOL[groupOf(id)]}">${icon(id,15)}${esc(titleOf(id))}<span class="muted tiny">${u[id]}</span></a>`).join('')}</div>`:'')}
   $('bosh-f').innerHTML=[['Hammasi',0]].concat(GROUPS.map((g,i)=>[g[0],i+1])).map(([t,i])=>`<button class="chip${this._g==i?' on':''}" data-gf="${i}">${i?`<i class="gdot" style="background:${GCOL[i-1]}"></i>`:''}${esc(t)}</button>`).join('');
   let h='';
   if(q){const m=all.filter(id=>(titleOf(id)+' '+(DESC[id]||'')+' '+id).toLowerCase().includes(q));h=m.length?`<div class="dash">${m.map(card).join('')}</div>`:`<div class="empty">"${esc(q)}" bo‘yicha ilova topilmadi</div>`}
@@ -303,7 +323,7 @@ document.addEventListener('keydown',e=>{const tag=(e.target.tagName||'');const t
   if(typing||open)return;
   if(e.key=='?'){e.preventDefault();keyHelp()}
   else if(e.key=='/'){e.preventDefault();if(cur=='bosh'&&!SINGLE&&$('bosh-q'))$('bosh-q').focus();else palette()}
-  else if(e.altKey&&(e.key=='ArrowLeft'||e.key=='ArrowRight')&&!SINGLE){e.preventDefault();const ids=APPS.map(a=>a[0]);const i=ids.indexOf(cur);go(ids[(i+(e.key=='ArrowRight'?1:-1)+ids.length)%ids.length])}
+  else if(e.altKey&&(e.key=='ArrowLeft'||e.key=='ArrowRight')&&!SINGLE){e.preventDefault();const ids=ORD();let i=ids.indexOf(cur);if(i<0)i=e.key=='ArrowRight'?-1:0;go(ids[(i+(e.key=='ArrowRight'?1:-1)+ids.length)%ids.length])}
   else if(e.altKey&&e.key.toLowerCase()=='h'){e.preventDefault();go('bosh')}});
 
 /* ---- yuqoriga tugmasi ---- */
@@ -321,7 +341,38 @@ function bootSingle(id){
   $('main').innerHTML=`<section class="app" id="${id}"></section>`;
   const sec=$(id),d=DEF[id];inited[id]=true;cur=id;
   if(d&&d.init){try{d.init(sec)}catch(e){console.error(e);sec.innerHTML=`<div class="err"><b>Bu ilovani ochishda xato yuz berdi.</b><br><span class="mono tiny">${esc(e.message)}</span></div>`}}else sec.innerHTML='<div class="err">Ilova yuklanmadi.</div>';
-  if(d&&d.onShow)try{d.onShow()}catch(e){console.error(e)}}
+  if(d&&d.onShow)try{d.onShow()}catch(e){console.error(e)}
+  abar(id)}
+/* ---- ilova paneli: guruh, o‘rni, sevimli, oldingi/keyingi, ma’lumot hajmi ---- */
+const ORD=()=>GROUPS.reduce((a,g)=>a.concat(g[1]),[]);
+const kb=n=>n<1024?n+' B':n<1048576?(n/1024).toFixed(1).replace('.',',')+' KB':(n/1048576).toFixed(2).replace('.',',')+' MB';
+const keySize=k=>{try{const v=localStorage.getItem(PREFIX+k);return v==null?0:(PREFIX.length+k.length+v.length)*2}catch(e){return 0}};
+const appKeys=id=>S.keys().filter(k=>k==id||k.indexOf(id+'_')==0);
+const totalSize=()=>S.keys().reduce((s,k)=>s+keySize(k),0);
+function abar(id){let b=$('fi-abar');const main=$('main');if(!main)return;
+  if(!b){b=document.createElement('div');b.id='fi-abar';b.className='abar';main.prepend(b);
+    b.addEventListener('click',e=>{const t=e.target.closest('[data-ab]');if(!t)return;const a=t.dataset.ab,o=ORD(),i=o.indexOf(cur);
+      if(a=='prev')go(o[(i-1+o.length)%o.length]);else if(a=='next')go(o[(i+1)%o.length]);else if(a=='fav'){toggleFav(cur);abar(cur)}else if(a=='info')appInfo(cur)})}
+  const gi=groupOf(id);if(id=='bosh'||gi<0){b.hidden=true;return}
+  const o=ORD(),i=o.indexOf(id),prev=o[(i-1+o.length)%o.length],next=o[(i+1)%o.length],fav=PREF.fav.includes(id),size=appKeys(id).reduce((s,k)=>s+keySize(k),0),uses=(PREF.use||{})[id]||0;
+  b.hidden=false;b.style.setProperty('--g',GCOL[gi]);
+  b.innerHTML=`<div class="ab-l"><span class="ab-ic">${icon(id,20)}</span><span class="ab-t"><span class="ab-g"><i class="gdot"></i>${esc(GROUPS[gi][0])}<span class="ab-n">${i+1} / ${o.length}</span></span><b>${esc(titleOf(id))}</b></span></div>
+  <div class="ab-r"><button type="button" class="ab-b" data-ab="prev" title="Oldingi: ${esc(titleOf(prev))}${SINGLE?'':' (Alt+←)'}" aria-label="Oldingi ilova: ${esc(titleOf(prev))}">${icon('chev',16,'flip')}</button><button type="button" class="ab-b" data-ab="next" title="Keyingi: ${esc(titleOf(next))}${SINGLE?'':' (Alt+→)'}" aria-label="Keyingi ilova: ${esc(titleOf(next))}">${icon('chev',16)}</button><button type="button" class="ab-b${fav?' on':''}" data-ab="fav" aria-pressed="${fav}" title="${fav?'Sevimlilardan olish':'Sevimlilarga qo‘shish'}">${icon('star',16)}<span>${fav?'Sevimlida':'Sevimli'}</span></button><button type="button" class="ab-b" data-ab="info" title="Ilova haqida: ma’lumotlar, havola, tugmalar">${icon('info',16)}<span>${size?kb(size):'Haqida'}</span></button></div>`;
+  b.title='';b.dataset.uses=uses}
+function appInfo(id){const keys=appKeys(id),size=keys.reduce((s,k)=>s+keySize(k),0),gi=groupOf(id),uses=(PREF.use||{})[id]||0;
+  const url=new URL(SINGLE?'../'+id+'/':id+'/',location.href).href.replace(/#.*$/,'');
+  modal(titleOf(id),`<div class="ai"><p class="ai-d">${esc(DESC[id]||'')}</p>
+   <div class="ai-g"><div><span>Guruh</span><b><i class="gdot" style="background:${GCOL[gi]}"></i> ${esc((GROUPS[gi]||['—'])[0])}</b></div><div><span>Ochilgan</span><b>${uses} marta</b></div><div><span>Ma’lumot hajmi</span><b>${size?kb(size):'yo‘q'}</b></div><div><span>Saqlanadi</span><b>Faqat shu brauzerda</b></div></div>
+   <h4>Alohida havola</h4><div class="ai-url"><input readonly value="${esc(url)}" aria-label="Ilova havolasi"><button type="button" class="ghost sm" data-ai="url">${icon('copyi',16)} Nusxa</button></div>
+   <p class="muted small" style="margin:6px 0 0">Bu havolani do‘stingizga yuborsangiz, ilova alohida sahifada ochiladi. Sizning yozuvlaringiz unga o‘tmaydi.</p>
+   <h4>Ma’lumotlar</h4>${keys.length?`<div class="row tight"><button type="button" class="ghost sm" data-ai="copy">${icon('copyi',16)} Zaxira nusxa olish</button><button type="button" class="ghost sm danger-t" data-ai="del">${icon('trash',16)} Ilova ma’lumotlarini o‘chirish</button></div><p class="muted small" style="margin:6px 0 0">O‘chirilsa, ilova namuna yozuvlar bilan boshidan boshlanadi. Barcha ilovalar zaxirasi uchun <a href="${hrefOf('zaxira')}">Sozlamalar</a> sahifasiga o‘ting.</p>`:'<p class="muted small">Bu ilova hali hech narsa saqlamagan.</p>'}
+   <h4>Tugmalar</h4><div class="row tight"><button type="button" class="ghost sm" data-ai="keys">Klaviatura tugmalari</button>${SINGLE?'':'<span class="muted small">Ilovalar orasida: <kbd>Alt</kbd>+<kbd>←</kbd> <kbd>→</kbd></span>'}</div></div>`,null,{onOpen(m){
+   m.querySelector('[role=dialog]').classList.add('ai-dlg');
+   m.addEventListener('click',async e=>{const t=e.target.closest('[data-ai]');if(!t)return;const a=t.dataset.ai;
+    if(a=='url')copy(url,t);
+    else if(a=='copy'){const o={};keys.forEach(k=>o[k]=S.get(k,null));copy(JSON.stringify(o),t)}
+    else if(a=='keys'){m.querySelector('.row.end button').click();setTimeout(keyHelp,50)}
+    else if(a=='del'){if(!await confirmBox('"'+titleOf(id)+'" ilovasidagi barcha yozuvlar o‘chirilsinmi? Sahifa qayta yuklanadi. Avval zaxira nusxa olishni maslahat beramiz.','O‘chirish',true))return;keys.forEach(k=>S.del(k));location.reload()}})}})}
 /* ---- muallif va aloqa ---- */
 function credits(){if($('fi-credits'))return;const f=document.createElement('footer');f.id='fi-credits';f.className='credits';
   f.innerHTML=`<div><b>© ${Math.max(2026,new Date().getFullYear())} Foydali ilovalar.</b> Barcha huquqlar himoyalangan. Ilovalar kodi va dizaynini muallif ruxsatisiz nusxalash, sotish yoki o‘z nomingizdan tarqatish taqiqlanadi.</div>

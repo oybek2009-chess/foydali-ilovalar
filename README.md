@@ -2,7 +2,7 @@
 
 ![Foydali ilovalar](img/muqova-katta.jpg)
 
-O‘zbek tilidagi 47 ta kundalik ilova. Hammasi brauzerda ishlaydi, o‘rnatish shart emas. Ma’lumotlar faqat sizning qurilmangizda (localStorage) saqlanadi.
+O‘zbek tilidagi 57 ta kundalik ilova. Hammasi brauzerda ishlaydi, o‘rnatish shart emas. Ma’lumotlar faqat sizning qurilmangizda (localStorage) saqlanadi.
 
 **Hammasi bitta joyda:** https://oybek2009-chess.github.io/foydali-ilovalar/
 
@@ -55,6 +55,16 @@ O‘zbek tilidagi 47 ta kundalik ilova. Hammasi brauzerda ishlaydi, o‘rnatish 
 | Baholar | https://oybek2009-chess.github.io/foydali-ilovalar/baho/ | Maktab baholari va chorak o‘rtachasi, universitet GPA va kreditlar, maqsadli ball rejalashtiruvchi. |
 | Sudoku | https://oybek2009-chess.github.io/foydali-ilovalar/sudoku/ | Raqamli jumboq: 4 daraja, qalamcha belgilar, bekor qilish, maslahat, kunlik jumboq va statistika. |
 | Qur’on xatmi | https://oybek2009-chess.github.io/foydali-ilovalar/xatm/ | Qur’on xatmi rejasi: kunlik sahifa, juz va suralar bo‘yicha belgilash, Ramazon xatmi va guruh xatmi. |
+| Sayohat rejasi | https://oybek2009-chess.github.io/foydali-ilovalar/sayohat/ | Kunma-kun marshrut, yuklar ro‘yxati shablonlari, ko‘p valyutali byudjet, xarajatni bo‘lish va hujjatlar muddati. |
+| To‘y va tadbir rejasi | https://oybek2009-chess.github.io/foydali-ilovalar/toy/ | Mehmonlar va javoblar, stollarga joylash, byudjet, ishlar rejasi, osh hisoblagich va taklifnoma matni. |
+| Ijara daftari | https://oybek2009-chess.github.io/foydali-ilovalar/ijara/ | Ijara beruvchi va ijarachi uchun: oylik to‘lovlar, kechikish, hisoblagichlar, shartnoma muddati va yillik daromad. |
+| Gullar parvarishi | https://oybek2009-chess.github.io/foydali-ilovalar/gul/ | Xona gullari: sug‘orish va o‘g‘itlash jadvali, mavsumga moslash, bugungi ishlar, tarix va ta’til rejasi. |
+| Ish vaqti hisobi | https://oybek2009-chess.github.io/foydali-ilovalar/ishvaqti/ | Loyihalar bo‘yicha vaqt taymeri, kunlik va haftalik ko‘rinish, yaxlitlash, daromad hisobi va hisob-faktura matni. |
+| Diktofon | https://oybek2009-chess.github.io/foydali-ilovalar/diktofon/ | Ovoz yozish, to‘lqin ko‘rinishi, belgilar, tezlikni o‘zgartirib tinglash, teglar va qidiruv. |
+| Metronom va tyuner | https://oybek2009-chess.github.io/foydali-ilovalar/metronom/ | Aniq metronom: o‘lchov, urg‘u, bo‘linmalar, tezlik trenajori; mikrofon orqali cholg‘u sozlagich. |
+| Test tuzish | https://oybek2009-chess.github.io/foydali-ilovalar/test/ | Turli savol turlari, matndan import, vaqtli test topshirish, natijalar va xatolar tahlili. |
+| Xotira o‘yini | https://oybek2009-chess.github.io/foydali-ilovalar/xotira/ | Juftlarni topish, ketma-ketlikni eslash, raqamlarni yodlash va yo‘qolgan narsani topish o‘yinlari. |
+| X va O | https://oybek2009-chess.github.io/foydali-ilovalar/xo/ | Kompyuterga qarshi uch daraja, ikki kishilik o‘yin va katta taxtada qatorga terish rejimi. |
 
 ## Tuzilishi
 

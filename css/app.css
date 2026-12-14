@@ -351,3 +351,38 @@ html{scrollbar-gutter:stable}
 nav::-webkit-scrollbar{width:6px}
 nav::-webkit-scrollbar-thumb{border-width:1px;background:transparent;background-clip:padding-box}
 nav:hover::-webkit-scrollbar-thumb{background:var(--sbar);background-clip:padding-box}
+
+/* ====== Ilova paneli va ilova haqida oynasi ====== */
+.abar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 14px;margin:-4px 0 18px;padding:0 0 14px;border-bottom:1px solid var(--line)}
+.ab-l{display:flex;align-items:center;gap:11px;min-width:0}
+.ab-ic{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;flex:none;background:color-mix(in srgb,var(--g,var(--acc)) 15%,transparent);color:var(--g,var(--acc))}
+.ab-t{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.ab-t b{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ab-g{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--mut);font-weight:500}
+.ab-g .gdot{background:var(--g,var(--acc))}
+.ab-n{margin-left:4px;padding:1px 7px;border-radius:20px;background:var(--soft);font-variant-numeric:tabular-nums}
+.ab-r{display:flex;flex-wrap:wrap;gap:6px;margin-left:auto}
+.ab-b{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 11px;border-radius:10px;background:var(--soft);color:var(--ink);border:1px solid transparent;font-size:13px;font-weight:500}
+.ab-b:hover{background:var(--soft2)}
+.ab-b .ic{color:var(--mut)}
+.ab-b.on .ic{color:var(--warn);fill:currentColor}
+.ab-b .flip{transform:scaleX(-1)}
+.abar[hidden]{display:none!important}
+@media(max-width:600px){.ab-r{margin-left:0;width:100%;flex-wrap:nowrap}.ab-b{flex:1 1 0;min-width:0;justify-content:center;padding:6px 8px}.ab-b span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ab-b[data-ab=prev],.ab-b[data-ab=next]{flex:0 0 40px}}
+body.single .abar{margin-top:4px}
+.ai-dlg{width:min(560px,100%)}
+.ai-d{margin:0 0 12px;color:var(--mut)}
+.ai-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.ai-g>div{background:var(--soft);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.ai-g span{font-size:12px;color:var(--mut)}.ai-g b{font-size:15px;display:flex;align-items:center;gap:6px}
+.ai h4{margin:16px 0 8px;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
+.ai-url{display:flex;gap:6px}.ai-url input{flex:1;min-width:0;font-size:13px}
+.danger-t{color:var(--bad)!important}
+/* bosh sahifa statistikasi */
+.dstats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:12px 0 2px}
+.ds{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.ds b{font-size:20px;font-variant-numeric:tabular-nums;line-height:1.15}
+.ds span{font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ds-top{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:2px}
+.ds-top .chip{gap:6px}.ds-top .chip .ic{color:var(--g,var(--acc))}
+@media(max-width:700px){.dstats{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.ds{grid-column:span 2;padding:8px 10px;border-radius:12px}.ds:nth-child(4),.ds:nth-child(5){grid-column:span 3}.ds b{font-size:17px}.ds span{font-size:11px}}
