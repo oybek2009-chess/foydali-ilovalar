@@ -22,9 +22,11 @@ const ymName=s=>{const [y,m]=s.split('-').map(Number);return OYLAR[m-1]+' '+y};
 /* ---------- sof funksiyalar ---------- */
 const T0=()=>{const n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate())};
 /* oylik hisoblar: har oy to‘lov kunida (31 → oy oxiri), birinchi oy — boshlanish sanasidan oldin emas */
+/* ijara narxi tarixi: hist=[{to:'YYYY-MM',rent}] — shu oygacha (shu oy ham) eski narx */
+function rentAt(ls,ym){const h=(ls.hist||[]).slice().sort((a,b)=>a.to<b.to?-1:1);for(const x of h)if(ym<=x.to)return+x.rent;return+ls.rent}
 function charges(ls,upto){if(!ls||!ls.start||!(+ls.rent>0))return[];const s=pd(ls.start);const end=ls.end?pd(ls.end):null;const out=[];let y=s.getFullYear(),m=s.getMonth();const day=Math.min(31,Math.max(1,Math.round(+ls.due||1)));
  for(let i=0;i<600;i++){const dim=new Date(y,m+1,0).getDate();let due=new Date(y,m,Math.min(day,dim));if(i==0&&due<s)due=new Date(s);
-  if(due>upto||(end&&due>end))break;out.push({ym:y+'-'+pad(m+1),due:ds(due),amt:+ls.rent});m++;if(m>11){m=0;y++}}
+  if(due>upto||(end&&due>end))break;out.push({ym:y+'-'+pad(m+1),due:ds(due),amt:rentAt(ls,y+'-'+pad(m+1))});m++;if(m>11){m=0;y++}}
  return out}
 /* to‘lovlarni eng eski qarzdan boshlab taqsimlash */
 function allocate(chs,pays,T){T=T||T0();const pool=(pays||[]).filter(p=>(p.kind||'rent')=='rent').slice().sort((a,b)=>a.d.localeCompare(b.d)).map(p=>({d:p.d,left:+p.a||0}));
@@ -103,7 +105,7 @@ const TABS_T=[['ijaram','Mening ijaram'],['tolovlar','To‘lovlarim'],['shartnom
 
 const CSS=`<style>
 #ijara .ij-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:12px}
-#ijara .ij-tabs{margin-bottom:14px;overflow-x:auto;max-width:100%;flex-wrap:nowrap}#ijara .ij-tabs button{flex:none}
+#ijara .ij-tabs{margin-bottom:14px;flex-wrap:wrap;max-width:100%}#ijara .ij-tabs button{flex:none}
 #ijara .ij-st{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin-bottom:14px}
 #ijara .ij-st .stat b{font-size:clamp(17px,2vw,22px)}
 #ijara .ij-b{display:inline-block;border-radius:20px;padding:1px 9px;font-size:12.5px;font-weight:600;background:var(--soft);color:var(--mut);white-space:nowrap}
@@ -288,6 +290,8 @@ async function editLease(l,pid){const isNew=!l;const T=T0();const v=l?Object.ass
  if(!r)return;const sn=snap();if(r=='__del'){st.leases=st.leases.filter(x=>x!==l);st.pays=st.pays.filter(x=>x.lid!=l.id);st.meters=st.meters.filter(x=>x.lid!=l.id);save();render();undoT('Shartnoma o‘chirildi',sn);return}
  if(!r.tenant){toast('Ijarachi ismini yozing');return}if(!r.start){toast('Boshlanish sanasini kiriting');return}if(!(r.rent>0)){toast('Ijara summasini kiriting');return}if(r.end&&r.end<r.start){toast('Tugash sanasi boshlanishdan oldin bo‘lmasin');return}
  const o={tenant:r.tenant,phone:r.phone,pid:r.pid,start:r.start,end:r.end,rent:r.rent,cur:r.cur,due:Math.min(31,Math.max(1,Math.round(r.due)||1)),dep:nz(r.dep),util:r.util,note:r.note};
+ if(!isNew&&+l.rent>0&&+r.rent!==+l.rent){const T=T0();const prev=new Date(T.getFullYear(),T.getMonth()-1,1);const pym=prev.getFullYear()+'-'+pad(prev.getMonth()+1);
+  if(pym>=String(l.start).slice(0,7)&&await confirmBox('Ijara summasi o‘zgardi. Yangi summa faqat shu oydan boshlab qo‘llansinmi? O‘tgan oylar eski summada ('+fmtC(l.rent,l.cur)+') qoladi. «Yo‘q» desangiz, barcha oylar yangi summa bilan qayta hisoblanadi.','Shu oydan boshlab'))o.hist=(l.hist||[]).filter(x=>x.to<pym).concat([{to:pym,rent:+l.rent}]);else o.hist=[]}
  if(isNew){const x=Object.assign({id:uid(),depSt:'held',closed:false,closedD:''},o);st.leases.push(x);st.ui.lid=x.id}else Object.assign(l,o);save();render();undoT('Saqlandi',sn)}
 async function closeLease(l){if(!l)return;const r=await form('Shartnomani yopish — '+l.tenant,[{k:'d',l:'Chiqib ketgan sana',t:'date'},{k:'ded',l:'Zalogdan ushlab qolinadi',t:'num'},{k:'note',l:'Izoh (sabab, holat)',w:1}],{d:ds(T0()),ded:''},{ok:'Yopish'});
  if(!r||r=='__del')return;const sn=snap();l.closed=true;l.closedD=r.d||ds(T0());if(!l.end||l.end>l.closedD)l.end=l.closedD;l.depSt='returned';l.depDed=nz(r.ded);if(r.note)l.note=(l.note?l.note+'. ':'')+r.note;save();render();
@@ -325,6 +329,6 @@ FI.app(K,{
   const act=s.leases.filter(l=>!l.closed);let debt=0,n=0;act.forEach(l=>{const A=allocate(charges(l,T),s.pays.filter(p=>p.lid==l.id),T);if(A.debt>0){n++;debt+=toSom(A.debt,l.cur,s.rates)}});
   const exp=act.filter(l=>{const k=leaseState(l,T).k;return k=='warn'||k=='bad'}).length;
   return{value:debt?som(debt):act.length+' ta',label:(debt?'ijara qarzi · '+n+' ijarachida':'faol shartnoma · qarz yo‘q')+(exp?' · '+exp+' ta shartnoma tugayapti':'')}},
- _t:{charges,allocate,leaseState,nextDue,meterAmt,occupancy,yearReport,monthly,remindText,toSom,fmtC,seed,fix}
+ _t:{rentAt,charges,allocate,leaseState,nextDue,meterAmt,occupancy,yearReport,monthly,remindText,toSom,fmtC,seed,fix}
 });
 })();

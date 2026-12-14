@@ -180,7 +180,7 @@ function css(){return`<style>
 #kalkulyator .kl-keys button:hover,#kalkulyator .kl-sci button:hover{background:var(--soft2)}
 #kalkulyator .kl-keys button.kl-op{color:var(--acc2);background:var(--soft2);font-size:24px}
 #kalkulyator .kl-keys button.kl-op:hover{background:var(--line)}
-#kalkulyator .kl-keys button.kl-eq{background:var(--acc);color:#fff;font-size:26px}
+#kalkulyator .kl-keys button.kl-eq{background:var(--accb,var(--acc));color:#fff;font-size:26px}
 #kalkulyator .kl-keys button.kl-eq:hover{background:var(--acc2)}
 #kalkulyator .kl-keys button.kl-m{min-height:44px;font-size:15px;background:transparent;border:1px solid var(--line);color:var(--mut)}
 #kalkulyator .kl-keys button.kl-c{color:var(--bad)}

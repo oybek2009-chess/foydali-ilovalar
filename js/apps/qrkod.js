@@ -171,7 +171,7 @@ const CSS=`<style>
 #qrkod .qr-col{display:flex;gap:8px;align-items:center}
 #qrkod .qr-col input[type=text]{font-family:'Geist Mono',ui-monospace,monospace}
 #qrkod .qr-info{font-size:13px;color:var(--mut);margin-top:8px}
-#qrkod .qr-dl a.btn,#qrkod a.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border-radius:10px;font-weight:600;text-decoration:none;background:var(--acc);color:#fff}
+#qrkod .qr-dl a.btn,#qrkod a.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border-radius:10px;font-weight:600;text-decoration:none;background:var(--accb,var(--acc));color:#fff}
 #qrkod a.btn:hover{background:var(--acc2)}
 #qrkod a.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
 #qrkod a.btn.ghost:hover{background:var(--soft)}

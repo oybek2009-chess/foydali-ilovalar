@@ -159,7 +159,7 @@ const CSS=`<style>
 #konvertor .kv-parts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 #konvertor .mono-wrap{font-family:'Geist Mono',ui-monospace,monospace;overflow-wrap:anywhere;word-break:break-all}
 @media(max-width:820px){#konvertor .kv-form{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}#konvertor .kv-val,#konvertor .kv-pr{grid-column:1/-1}#konvertor .kv-cols{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){#konvertor .kv-cats{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}#konvertor .kv-cats .chip{flex:none}}
+@media(max-width:600px){#konvertor .kv-cats{flex-wrap:wrap}#konvertor .kv-cats .chip{flex:none}}
 @media(max-width:480px){#konvertor .kv-form{grid-template-columns:minmax(0,1fr)}#konvertor .kv-sw{justify-self:center;transform:rotate(90deg)}}
 </style>`;
 

@@ -154,7 +154,7 @@ const dayDate=i=>addD(pd(st.week.start),i);
 const todayIdx=()=>{if(!st.week)return-1;const i=dayDiff(pd(st.week.start),new Date());return i>=0&&i<7?i:-1};
 
 const CSS=`<style>
-#menyu .mn-tabs{margin-bottom:12px;overflow-x:auto;max-width:100%;flex-wrap:nowrap}#menyu .mn-tabs button{flex:none}
+#menyu .mn-tabs{margin-bottom:12px;flex-wrap:wrap;max-width:100%}#menyu .mn-tabs button{flex:none}
 #menyu .mn-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
 #menyu .mn-wk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:10px}
 #menyu .mn-day{border:1px solid var(--line);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:6px;background:var(--card)}

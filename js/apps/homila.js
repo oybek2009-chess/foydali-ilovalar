@@ -118,8 +118,8 @@ const CSS=`<style>
 #homila .hm-st{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
 #homila .hm-fruit{display:flex;gap:14px;align-items:center}
 #homila .hm-fruit .ic2{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,#2b9348 16%,var(--soft));font-size:13px;font-weight:700;color:var(--ok);flex:none;text-align:center;line-height:1.1}
-#homila .hm-wk{display:flex;gap:4px;overflow-x:auto;padding-bottom:6px}
-#homila .hm-wk button{min-width:40px;min-height:40px;padding:0 6px;background:var(--soft);color:var(--ink);font-weight:500}
+#homila .hm-wk{display:grid;grid-template-columns:repeat(auto-fill,minmax(36px,1fr));gap:4px}
+#homila .hm-wk button{min-width:0;min-height:40px;padding:0 6px;background:var(--soft);color:var(--ink);font-weight:500}
 #homila .hm-wk button.on{background:var(--ink);color:var(--bg)}
 #homila .hm-wk button.now{box-shadow:inset 0 0 0 2px #d63384}
 #homila .hm-tl{list-style:none;margin:0;padding:0}

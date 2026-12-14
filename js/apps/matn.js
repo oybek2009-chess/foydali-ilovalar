@@ -206,7 +206,7 @@ function buildHTML(){const P=panelHTML();
    <div class="mt-panel">${TABS.map(([k])=>`<div id="mt-p-${k}" hidden>${P[k]}</div>`).join('')}
     <label class="ck" style="margin-top:8px;border-top:1px solid var(--line);padding-top:6px" id="mt-sow"><input type="checkbox" id="mt-so" ${st.selOnly?'checked':''}> Matnning bir qismi belgilangan bo‘lsa, faqat unga qo‘llash</label></div>
    <div id="mt-ob" hidden style="margin-top:14px"><div class="row between"><h3 style="margin:0" id="mt-oh">Natija</h3><span class="small muted" id="mt-on"></span></div>
-    <textarea class="mt-out" id="mt-o" readonly style="margin-top:8px"></textarea>
+    <textarea class="mt-out" id="mt-o" readonly aria-label="Natija" style="margin-top:8px"></textarea>
     <div class="row tight" style="margin-top:8px"><button class="sm" id="mt-ocp" type="button">Nusxa olish</button><button class="ghost sm" id="mt-orp" type="button">Matn o‘rniga qo‘yish</button><button class="ghost sm" id="mt-oad" type="button">Matn oxiriga qo‘shish</button><button class="ghost sm" id="mt-ox" type="button">Yopish</button></div></div>
   </div>
   <div>

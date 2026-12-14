@@ -104,7 +104,7 @@ const CSS=`<style>
 #yozish .yz-keys{font-size:13px;color:var(--mut);margin-top:10px}
 #yozish .yz-res .big{color:var(--acc)}
 #yozish .yz-rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
-#yozish .yz-pb{display:inline-block;background:var(--acc);color:#fff;border-radius:20px;padding:2px 12px;font-weight:700;font-size:14px}
+#yozish .yz-pb{display:inline-block;background:var(--accb,var(--acc));color:#fff;border-radius:20px;padding:2px 12px;font-weight:700;font-size:14px}
 #yozish svg text{fill:var(--mut);font-size:11px;font-family:inherit}
 #yozish .yz-leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--mut)}
 #yozish .yz-leg i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}

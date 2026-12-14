@@ -99,7 +99,7 @@ const GCOL={sov:'#1d6fb8',isit:'#c62828',uy:'#8e44ad',osh:'#ff4f00',el:'#0f8a8a'
 const grpOf=a=>(pre(a.k)||{g:'boshqa'}).g;
 
 const CSS=`<style>
-#elektr .el-tabs{margin-bottom:14px;overflow-x:auto;max-width:100%;flex-wrap:nowrap}#elektr .el-tabs button{flex:none}
+#elektr .el-tabs{margin-bottom:14px;flex-wrap:wrap;max-width:100%}#elektr .el-tabs button{flex:none}
 #elektr .el-st{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin-bottom:14px}
 #elektr .el-st .stat b{font-size:clamp(17px,2vw,22px)}
 #elektr .el-add{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}#elektr .el-add select{flex:2 1 220px;width:auto}

@@ -112,7 +112,7 @@ const CSS=`<style>
 #sayohat .sy-hero h3{margin:0;font-size:21px}
 #sayohat .sy-cd{text-align:right}
 #sayohat .sy-cd b{display:block;font-size:clamp(26px,5vw,38px);line-height:1;font-variant-numeric:tabular-nums;color:var(--acc2)}
-#sayohat .sy-tabs{margin-bottom:14px;overflow-x:auto;max-width:100%;flex-wrap:nowrap}
+#sayohat .sy-tabs{margin-bottom:14px;flex-wrap:wrap;max-width:100%}
 #sayohat .sy-tabs button{flex:none}
 #sayohat .sy-st{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin-bottom:14px}
 #sayohat .sy-st .stat b{font-size:clamp(17px,2vw,22px)}

@@ -252,7 +252,7 @@ function stopTick(){if(timer){clearInterval(timer);timer=null}}
 const CSS=`<style>
 #jadval .jd-hd{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 #jadval #jd-tt{width:auto;flex:1 1 200px;max-width:280px;font-weight:600}
-#jadval .jd-bd{display:inline-block;background:var(--acc);color:#fff;border-radius:10px;font-size:12px;padding:0 7px;margin-left:4px;line-height:18px}
+#jadval .jd-bd{display:inline-block;background:var(--accb,var(--acc));color:#fff;border-radius:10px;font-size:12px;padding:0 7px;margin-left:4px;line-height:18px}
 #jadval .jd-bg{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
 #jadval .jd-nc{background:var(--soft);border-radius:16px;padding:18px 20px;border-left:6px solid var(--c)}
 #jadval .jd-k{font-size:12px;letter-spacing:.08em;font-weight:600;color:var(--mut)}
@@ -284,7 +284,7 @@ const CSS=`<style>
 #jadval .jd-c span{color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
 #jadval .jd-c .jd-ty{color:var(--ink);font-weight:500}
 #jadval .jd-c .jd-note{color:var(--acc2);font-style:italic}
-#jadval .jd-c .jd-hwb{background:var(--acc);color:#fff;border-radius:8px;padding:0 6px;font-size:11px;margin-top:2px}
+#jadval .jd-c .jd-hwb{background:var(--accb,var(--acc));color:#fff;border-radius:8px;padding:0 6px;font-size:11px;margin-top:2px}
 #jadval .jd-c.empty{background:transparent;border:1px dashed var(--line);align-items:center;justify-content:center;color:var(--mut)}
 #jadval .jd-c.empty span{font-size:20px;opacity:0;transition:opacity .15s}#jadval .jd-c.empty:hover span,#jadval .jd-c.empty:focus-visible span{opacity:1}
 #jadval .jd-c.now{box-shadow:0 0 0 3px var(--acc)}

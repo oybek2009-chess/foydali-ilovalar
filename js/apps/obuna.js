@@ -93,7 +93,7 @@ const sub=id=>st.subs.find(x=>x.id==id);
 const TABS=[['yaqin','Yaqin to‘lovlar'],['royxat','Obunalar'],['kalendar','Kalendar'],['tahlil','Tahlil'],['tejash','Tejash'],['bekor','Bekor qilinganlar']];
 
 const CSS=`<style>
-#obuna .ob-tabs{margin-bottom:14px;overflow-x:auto;max-width:100%;flex-wrap:nowrap}#obuna .ob-tabs button{flex:none}
+#obuna .ob-tabs{margin-bottom:14px;flex-wrap:wrap;max-width:100%}#obuna .ob-tabs button{flex:none}
 #obuna .ob-st{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin-bottom:14px}
 #obuna .ob-st .stat b{font-size:clamp(17px,2vw,22px)}
 #obuna .ob-av{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:none;font-weight:700;font-size:16px;color:var(--c);background:color-mix(in srgb,var(--c) 16%,transparent)}

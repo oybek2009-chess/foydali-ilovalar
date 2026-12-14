@@ -82,8 +82,8 @@ const TABS=[['bugun','Bugun'],['hayvon','Hayvonlar'],['sogliq','Sog‘liq'],['va
 const DISC=`<p class="hv-disc" role="note"><b>Veterinar maslahati asosida.</b> Ilovada tayyor emlash yoki davolash jadvali yo‘q — sanalar va keyingi muddatlarni veterinaringiz tavsiyasiga ko‘ra o‘zingiz kiritasiz. Ilova tibbiy maslahat bermaydi; hayvoningiz betob bo‘lsa, veterinarga murojaat qiling.</p>`;
 
 const CSS=`<style>
-#hayvon .hv-tabs{margin-bottom:12px;overflow-x:auto;max-width:100%;flex-wrap:nowrap}#hayvon .hv-tabs button{flex:none}
-#hayvon .hv-pf{display:flex;gap:6px;overflow-x:auto;max-width:100%;padding-bottom:4px;margin-bottom:12px}#hayvon .hv-pf .chip{flex:none;display:inline-flex;align-items:center;gap:6px}
+#hayvon .hv-tabs{margin-bottom:12px;flex-wrap:wrap;max-width:100%}#hayvon .hv-tabs button{flex:none}
+#hayvon .hv-pf{display:flex;gap:6px;flex-wrap:wrap;max-width:100%;padding-bottom:4px;margin-bottom:12px}#hayvon .hv-pf .chip{flex:none;display:inline-flex;align-items:center;gap:6px}
 #hayvon .hv-av{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;flex:none;color:var(--c);background:color-mix(in srgb,var(--c) 17%,transparent)}
 #hayvon .hv-av.sm{width:26px;height:26px;border-radius:8px}#hayvon .hv-av.lg{width:64px;height:64px;border-radius:18px}
 #hayvon .hv-st{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px;margin-bottom:14px}

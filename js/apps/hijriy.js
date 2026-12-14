@@ -93,7 +93,7 @@ const OFFT=o=>o==0?'tuzatishsiz':(o>0?'+':'−')+Math.abs(o)+' kun';
 const NOTE=`<p class="hj-note" role="note"><b>Taxminiy hisob.</b> Sanalar jadvalli (arifmetik) hijriy taqvim bo‘yicha hisoblanadi. Haqiqiy sana oy ko‘rinishi (hilol) va rasmiy e’longa bog‘liq — <b>±1 kun</b> farq bo‘lishi mumkin. Rasmiy sana boshqacha bo‘lsa, tuzatishni o‘zgartiring.</p>`;
 
 const CSS=`<style>
-#hijriy .hj-tabs{margin-bottom:14px;overflow-x:auto;max-width:100%;flex-wrap:nowrap}#hijriy .hj-tabs button{flex:none}
+#hijriy .hj-tabs{margin-bottom:14px;flex-wrap:wrap;max-width:100%}#hijriy .hj-tabs button{flex:none}
 #hijriy .hj-hero{border-radius:18px;padding:18px 20px;background:linear-gradient(120deg,color-mix(in srgb,var(--acc) 14%,var(--card)),var(--soft));border:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 20px;align-items:center;margin-bottom:14px}
 #hijriy .hj-hero .hd{font-size:clamp(26px,5vw,40px);font-weight:700;line-height:1.1;letter-spacing:-.01em;overflow-wrap:anywhere}
 #hijriy .hj-hero .gd{font-size:clamp(15px,2.4vw,18px);color:var(--mut);margin-top:4px}

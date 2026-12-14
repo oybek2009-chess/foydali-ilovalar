@@ -206,7 +206,7 @@ const CSS=`<style>
 #retsept .rt-steps .rt-tmw{grid-column:2}
 #retsept .rt-tmw{display:inline-flex;align-items:center;gap:2px}
 #retsept .rt-tm{background:var(--soft);color:var(--ink);border:1px solid var(--line);min-height:38px;padding:4px 12px;font-variant-numeric:tabular-nums}
-#retsept .rt-tm.run{background:var(--acc);color:#fff;border-color:var(--acc)}
+#retsept .rt-tm.run{background:var(--accb,var(--acc));color:#fff;border-color:var(--acc)}
 #retsept .rt-tm.done{background:var(--bad);color:#fff;border-color:var(--bad)}
 #retsept .rt-bar{display:grid;grid-template-columns:minmax(0,1fr) 60px;gap:10px;align-items:center}
 #retsept .rt-hv{border-bottom:1px solid var(--line);padding:10px 0}

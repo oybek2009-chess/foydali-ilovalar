@@ -103,8 +103,8 @@ function period(k){const T=T0(),td=ds(T),cur=ymOf(td);if(k=='otgan'){const p=shi
  if(k=='30')return{from:ds(addD(T,-29)),to:td,label:'so‘nggi 30 kun'};if(k=='hammasi')return{from:'2000-01-01',to:td,label:'butun o‘quv davri'};return{from:ymFirst(cur),to:td,label:ymT(cur).toLowerCase()+' oyi'}}
 
 const CSS=`<style>
-#davomat .dv-tabs{margin-bottom:12px;overflow-x:auto;max-width:100%;flex-wrap:nowrap}#davomat .dv-tabs button{flex:none}
-#davomat .dv-gs{display:flex;gap:6px;overflow-x:auto;max-width:100%;padding-bottom:4px;margin-bottom:12px}#davomat .dv-gs .chip{flex:none}
+#davomat .dv-tabs{margin-bottom:12px;flex-wrap:wrap;max-width:100%}#davomat .dv-tabs button{flex:none}
+#davomat .dv-gs{display:flex;gap:6px;flex-wrap:wrap;max-width:100%;padding-bottom:4px;margin-bottom:12px}#davomat .dv-gs .chip{flex:none}
 #davomat .dv-gs .chip i{width:10px;height:10px;border-radius:50%;background:var(--c);display:inline-block}
 #davomat .dv-st{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,118px),1fr));gap:8px;margin-bottom:12px}
 #davomat .dv-st .stat{padding:10px 12px}#davomat .dv-st .stat b{font-size:clamp(18px,2.2vw,24px)}

@@ -105,7 +105,7 @@ const CSS=`<style>
 #sudoku .su-pad{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;max-width:470px;margin:10px auto 0}
 #sudoku .su-pad button{background:var(--soft);color:var(--ink);padding:0;min-height:54px;font-size:24px;font-weight:600;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;line-height:1.1;border-radius:9px}
 #sudoku .su-pad button:hover{background:var(--soft2)}
-#sudoku .su-pad button.on{background:var(--acc);color:#fff}
+#sudoku .su-pad button.on{background:var(--accb,var(--acc));color:#fff}
 #sudoku .su-pad button small{font-size:11px;font-weight:500;color:var(--mut)}
 #sudoku .su-pad button.on small{color:#fff}
 #sudoku .su-pad.nt button{color:var(--info)}
@@ -114,7 +114,7 @@ const CSS=`<style>
 #sudoku .su-tools button:hover{background:var(--soft)}
 #sudoku .su-tools button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 #sudoku .su-tools svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-#sudoku .su-tools .bdg{position:absolute;top:3px;right:5px;font-size:10px;background:var(--acc);color:#fff;border-radius:8px;padding:0 5px;line-height:15px}
+#sudoku .su-tools .bdg{position:absolute;top:3px;right:5px;font-size:10px;background:var(--accb,var(--acc));color:#fff;border-radius:8px;padding:0 5px;line-height:15px}
 #sudoku .su-lv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
 #sudoku .su-lv button{background:var(--soft);color:var(--ink);font-weight:600;display:flex;flex-direction:column;align-items:flex-start;text-align:left;white-space:normal;line-height:1.2;padding:8px 12px}
 #sudoku .su-lv button small{font-weight:400;font-size:12px;color:var(--mut)}

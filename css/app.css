@@ -2,7 +2,7 @@
 :root{color-scheme:light dark;
 --bg:light-dark(#e9eaec,#141517);--card:light-dark(#fff,#1d1f22);--ink:light-dark(#111214,#eceef0);--mut:light-dark(#5b6068,#9ca2aa);
 --line:light-dark(#d3d5d9,#2e3136);--soft:light-dark(#f3f4f5,#25282c);--soft2:light-dark(#e6e8eb,#2d3035);
---acc:#ff4f00;--acc2:light-dark(color-mix(in srgb,var(--acc) 78%,#000),color-mix(in srgb,var(--acc) 72%,#fff));--accs:light-dark(color-mix(in srgb,var(--acc) 11%,#fff),color-mix(in srgb,var(--acc) 22%,#1d1f22));
+--acc:#ff4f00;--accb:color-mix(in srgb,var(--acc) 84%,#000);--acc2:light-dark(color-mix(in srgb,var(--acc) 78%,#000),color-mix(in srgb,var(--acc) 72%,#fff));--accs:light-dark(color-mix(in srgb,var(--acc) 11%,#fff),color-mix(in srgb,var(--acc) 22%,#1d1f22));
 --ok:light-dark(#1f8a4c,#4cc27d);--warn:light-dark(#b7791f,#f0b429);--bad:light-dark(#c62828,#ff6b6b);--info:light-dark(#1d6fb8,#6aa8e0);
 --c1:#ff4f00;--c2:#1d6fb8;--c3:#1f8a4c;--c4:#b7791f;--c5:#8e44ad;--c6:#c62828;--c7:#0f8a8a;--c8:#6b7280;
 --r:12px;--shadow:0 8px 30px light-dark(#0002,#0008)}
@@ -60,7 +60,7 @@ input[type=range]{accent-color:var(--acc);width:100%;min-height:36px}
 input[type=color]{width:44px;height:44px;border:1px solid var(--line);border-radius:10px;padding:2px;background:var(--soft)}
 label.ck{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
 /* buttons */
-button{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:9px 16px;min-height:44px;font-weight:600;cursor:pointer;white-space:nowrap}
+button{background:var(--accb,var(--acc));color:#fff;border:0;border-radius:10px;padding:9px 16px;min-height:44px;font-weight:600;cursor:pointer;white-space:nowrap}
 button:hover{background:var(--acc2)}
 button:disabled{opacity:.45;cursor:not-allowed}
 button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
@@ -223,7 +223,7 @@ nav .nhelp kbd{margin-left:auto}
 .keys td{padding:10px 6px}.keys td:first-child{white-space:nowrap}
 /* yuqoriga */
 .totop{position:fixed;right:18px;bottom:18px;width:48px;height:48px;padding:0;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--bg);box-shadow:var(--shadow);z-index:30}
-.totop:hover{background:var(--acc);color:#fff}
+.totop:hover{background:var(--accb,var(--acc));color:#fff}
 .others .chips a{display:inline-flex;align-items:center;gap:6px}.others .chips .ic{color:var(--mut)}
 
 @media(max-width:600px){.crumb{display:none}.kbtn{min-width:0}.kbtn kbd{display:none}.hero{align-items:flex-start}.dlink{min-height:150px}}

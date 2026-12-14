@@ -83,7 +83,7 @@ const item=id=>st.items.find(x=>x.id==id);
 const TABS=[['royxat','Buyumlar'],['kafolat','Kafolatlar'],['qarz','Qarzga berilgan'],['tamir','Ta’mir tarixi'],['hisobot','Qiymat va hisobot'],['sugurta','Sug‘urta ro‘yxati']];
 
 const CSS=`<style>
-#buyumlar .bu-tabs{margin-bottom:14px;overflow-x:auto;max-width:100%;flex-wrap:nowrap}#buyumlar .bu-tabs button{flex:none}
+#buyumlar .bu-tabs{margin-bottom:14px;flex-wrap:wrap;max-width:100%}#buyumlar .bu-tabs button{flex:none}
 #buyumlar .bu-st{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin-bottom:14px}
 #buyumlar .bu-st .stat b{font-size:clamp(17px,2vw,22px)}
 #buyumlar .bu-ctl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}#buyumlar .bu-ctl input[type=search]{flex:2 1 200px;width:auto}#buyumlar .bu-ctl select{flex:1 1 130px;width:auto}

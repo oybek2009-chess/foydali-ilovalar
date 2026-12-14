@@ -101,7 +101,7 @@ const CSS=`<style>
 #dori .dr-ds.ok .t,#dori .dr-ds.skip .t{color:var(--mut)}
 #dori .dr-ds.vaqt{background:var(--accs);border-radius:10px}
 #dori .dr-b{font-size:13px;font-weight:600;border-radius:20px;padding:2px 10px;background:var(--soft)}
-#dori .dr-b.ok{color:var(--ok)}#dori .dr-b.bad{color:var(--bad)}#dori .dr-b.warn{color:var(--warn)}#dori .dr-b.acc{background:var(--acc);color:#fff}
+#dori .dr-b.ok{color:var(--ok)}#dori .dr-b.bad{color:var(--bad)}#dori .dr-b.warn{color:var(--warn)}#dori .dr-b.acc{background:var(--accb,var(--acc));color:#fff}
 #dori .dr-mc{border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
 #dori .dr-mc.ps{opacity:.6}
 #dori .dr-mc .row{gap:6px}

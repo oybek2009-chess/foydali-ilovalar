@@ -84,7 +84,7 @@ const CSS=`<style>
 #matematika .mt-kp button{min-height:62px;font-size:28px;background:var(--soft);color:var(--ink);border:1px solid var(--line);font-variant-numeric:tabular-nums}
 #matematika .mt-kp button:hover{background:var(--soft2)}
 #matematika .mt-kp button:active{transform:scale(.96)}
-#matematika .mt-kp button.go{background:var(--acc);color:#fff;border-color:var(--acc)}
+#matematika .mt-kp button.go{background:var(--accb,var(--acc));color:#fff;border-color:var(--acc)}
 #matematika .mt-kp button.wide{grid-column:1/-1;min-height:48px;font-size:20px}
 #matematika .mt-mc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:420px;margin:14px auto 0}
 #matematika .mt-mc button{min-height:88px;font-size:36px;background:var(--soft);color:var(--ink);border:2px solid var(--line);border-radius:16px}
@@ -102,7 +102,7 @@ const CSS=`<style>
 #matematika .mt-grid div.off{opacity:.35}
 #matematika .mt-leg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mut);margin-top:8px}
 #matematika .mt-leg i{width:12px;height:12px;border-radius:3px;display:inline-block;vertical-align:-1px;margin-right:4px}
-#matematika .mt-rec{display:inline-block;background:var(--acc);color:#fff;border-radius:20px;padding:3px 14px;font-weight:700}
+#matematika .mt-rec{display:inline-block;background:var(--accb,var(--acc));color:#fff;border-radius:20px;padding:3px 14px;font-weight:700}
 @media(max-width:420px){#matematika .mt-kp button{min-height:56px;font-size:24px}#matematika .mt-grid{grid-template-columns:22px repeat(10,minmax(0,1fr));gap:2px}#matematika .mt-grid div{min-height:28px;font-size:11px}}
 </style>`;
 

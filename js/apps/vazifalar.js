@@ -311,7 +311,7 @@ const CSSs=`<style>
 #vazifalar .vz-kb{margin-top:12px}
 #vazifalar .vz-wrap{container-type:inline-size}
 #vazifalar .vz-side{display:grid;grid-template-columns:210px minmax(0,1fr);gap:20px}
-@container (max-width:760px){#vazifalar .vz-side{grid-template-columns:minmax(0,1fr);gap:12px}#vazifalar .vz-lists{flex-direction:row;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}#vazifalar .vz-li{width:auto;flex:none}#vazifalar .vz-li.on{background:var(--ink);color:var(--bg)}#vazifalar .vz-li.on .n{color:inherit}}
+@container (max-width:760px){#vazifalar .vz-side{grid-template-columns:minmax(0,1fr);gap:12px}#vazifalar .vz-lists{flex-direction:row;flex-wrap:wrap;gap:6px}#vazifalar .vz-li{width:auto;flex:none}#vazifalar .vz-li.on{background:var(--ink);color:var(--bg)}#vazifalar .vz-li.on .n{color:inherit}}
 @container (max-width:560px){#vazifalar .vz-tb .seg button{padding:6px 10px}#vazifalar .vz-qf button{padding:9px 12px}#vazifalar .vz-acts .vz-ib{width:32px}}
 @media(max-width:600px){#vazifalar .vz-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .vz-ed .vz-subs{list-style:none;padding:0;margin:6px 0}

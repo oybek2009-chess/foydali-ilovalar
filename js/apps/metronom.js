@@ -81,7 +81,7 @@ const CSS=`<style>
 #metronom .mt-dot{width:42px;height:42px;min-height:42px;padding:0;border-radius:50%;border:2px solid var(--line);background:var(--soft);color:var(--mut);font-weight:700;font-size:14px;display:inline-flex;align-items:center;justify-content:center;position:relative}
 #metronom .mt-dot.l2{background:var(--accs);border-color:var(--acc);color:var(--acc2)}
 #metronom .mt-dot.l0{opacity:.45;border-style:dashed;background:transparent}
-#metronom .mt-dot.cur{transform:scale(1.15);background:var(--acc);color:#fff;border-color:var(--acc)}
+#metronom .mt-dot.cur{transform:scale(1.15);background:var(--accb,var(--acc));color:#fff;border-color:var(--acc)}
 #metronom .mt-dot.l0.cur{background:var(--soft2);color:var(--mut);opacity:.8}
 html:not(.nomotion) #metronom .mt-dot{transition:transform .08s,background .08s}
 #metronom .mt-subs{display:flex;justify-content:center;gap:4px;height:8px;margin-bottom:10px}
@@ -97,7 +97,7 @@ html:not(.nomotion) #metronom .mt-dot{transition:transform .08s,background .08s}
 #metronom .mt-r input[type=number]{width:76px}
 #metronom .mt-r input[type=range]{flex:1 1 120px}
 #metronom .mt-tempi{display:flex;flex-wrap:wrap;gap:6px}
-#metronom .mt-tempi .chip.on{background:var(--acc);color:#fff}
+#metronom .mt-tempi .chip.on{background:var(--accb,var(--acc));color:#fff}
 #metronom .mt-pre{display:flex;flex-wrap:wrap;gap:6px}
 #metronom .mt-tu{border:1px solid var(--line);border-radius:var(--r);padding:16px;text-align:center;margin-bottom:14px}
 #metronom .mt-note{font:700 clamp(64px,18vw,110px)/1 Geist,sans-serif;letter-spacing:-.03em}
@@ -167,7 +167,7 @@ function vMet(){const b=curBpm(),tn=tempoName(b),sig=st.n+'/'+st.d,isStd=SIGS.in
    <p class="muted tiny" style="margin:0">Boshlang‘ich tezlik — yuqoridagi BPM. Manfiy qadam sekinlashtiradi.</p></div>
   <div class="box"><h3>Ichki ritm mashqi</h3><label class="ck"><input type="checkbox" id="mt-gpon" ${st.gap.on?'checked':''}>Ba’zi taktlar jim bo‘lsin</label>
    <div class="mt-r"><input type="number" id="mt-gpp" min="1" max="16" value="${st.gap.play}" aria-label="Chalinadigan taktlar"><span>takt chalinadi,</span><input type="number" id="mt-gpm" min="1" max="16" value="${st.gap.mute}" aria-label="Jim taktlar"><span>takt jim</span></div>
-   <h3>Mashq vaqti</h3><div class="mt-r"><span>Maqsad</span><select id="mt-tgt" style="width:auto">${[0,5,10,15,20,30,45,60].map(m=>`<option value="${m}"${m==st.tgt?' selected':''}>${m?m+' daqiqa':'yo‘q'}</option>`).join('')}</select></div>
+   <h3>Mashq vaqti</h3><div class="mt-r"><span>Maqsad</span><select id="mt-tgt" aria-label="Mashq maqsadi" style="width:auto">${[0,5,10,15,20,30,45,60].map(m=>`<option value="${m}"${m==st.tgt?' selected':''}>${m?m+' daqiqa':'yo‘q'}</option>`).join('')}</select></div>
    <p class="muted tiny" style="margin:0">Maqsadga yetganda qo‘ng‘iroq chalinadi. 10 soniyadan uzun har bir mashq jurnalga yoziladi.</p></div>
  </div>
  <h3>Presetlar</h3><div class="mt-pre">${st.presets.map(p=>`<button type="button" class="chip" data-a="pre" data-id="${p.id}" title="${p.n}/${p.d}, ${p.bpm} BPM">${esc(p.name)} · ${p.bpm}</button>`).join('')}<button type="button" class="chip" data-a="presave">+ Hozirgisini saqlash</button></div>

@@ -222,7 +222,7 @@ const CSS=`<style>
 #test .ts-op .lt{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--soft);font:700 13px 'Geist Mono',monospace}
 #test .ts-op.sq .lt{border-radius:7px}
 #test .ts-op.on{border-color:var(--acc);background:var(--accs)}
-#test .ts-op.on .lt{background:var(--acc);color:#fff}
+#test .ts-op.on .lt{background:var(--accb,var(--acc));color:#fff}
 #test .ts-op.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--card))}
 #test .ts-op.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--card))}
 #test .ts-op:disabled{opacity:1;cursor:default}

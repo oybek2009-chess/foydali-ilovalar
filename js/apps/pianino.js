@@ -160,7 +160,7 @@ const CSS=`<style>
 #pianino .pn-roll{display:flex;gap:4px;overflow:hidden;padding:6px 0;min-height:44px;align-items:center}
 #pianino .pn-roll span{flex:none;border-radius:8px;padding:4px 8px;background:var(--soft);font:600 14px/1.2 'Geist Mono',monospace;color:var(--mut)}
 #pianino .pn-roll span.ok{background:color-mix(in srgb,var(--ok) 20%,var(--card));color:var(--ok)}
-#pianino .pn-roll span.cur{background:var(--acc);color:#fff;transform:scale(1.12)}
+#pianino .pn-roll span.cur{background:var(--accb,var(--acc));color:#fff;transform:scale(1.12)}
 #pianino .pn-prog{height:8px;border-radius:5px;background:var(--soft2);overflow:hidden}
 #pianino .pn-prog i{display:block;height:100%;background:var(--ok);transition:width .2s}
 #pianino .pn-cg{display:flex;flex-wrap:wrap;gap:6px}

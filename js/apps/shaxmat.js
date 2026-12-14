@@ -53,7 +53,7 @@ const CSS=`<style>
 #shaxmat .sx-h{position:relative;min-height:clamp(170px,32vh,320px);border-radius:18px;border:0;padding:16px;background:var(--soft);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;touch-action:manipulation;-webkit-tap-highlight-color:transparent;white-space:normal;width:100%}
 #shaxmat .sx-h:hover{background:var(--soft2)}
 #shaxmat .sx-h.rot{transform:rotate(180deg)}
-#shaxmat .sx-h.on{background:var(--acc);color:#fff}
+#shaxmat .sx-h.on{background:var(--accb,var(--acc));color:#fff}
 #shaxmat .sx-h.on:hover{background:var(--acc2)}
 #shaxmat .sx-h.low{background:var(--bad);color:#fff}
 #shaxmat .sx-h.low.on{animation:sxBl 1s steps(2) infinite}

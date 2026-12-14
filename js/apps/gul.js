@@ -114,7 +114,7 @@ const TABS=[['bugun','Bugun'],['gullar','O‘simliklar'],['kalendar','Kalendar']
 const overT=n=>n>0?n+' kun kechikdi':n==0?'bugun':n==-1?'ertaga':(-n)+' kundan keyin';
 
 const CSS=`<style>
-#gul .gl-tabs{margin-bottom:14px;overflow-x:auto;max-width:100%;flex-wrap:nowrap}#gul .gl-tabs button{flex:none}
+#gul .gl-tabs{margin-bottom:14px;flex-wrap:wrap;max-width:100%}#gul .gl-tabs button{flex:none}
 #gul .gl-st{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px;margin-bottom:14px}
 #gul .gl-st .stat b{font-size:clamp(17px,2vw,22px)}
 #gul .gl-av{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;flex:none;color:var(--c);background:color-mix(in srgb,var(--c) 16%,transparent)}

@@ -5,7 +5,7 @@ const PREFIX='fi_';
 /* har bir ilova ma’lumoti oxirgi marta qachon o‘zgarganini eslab qolish (zaxiraga kirmaydi) */
 const MKEY='fi~meta';let META=null,metaT=0;
 const metaGet=()=>{if(!META){try{META=JSON.parse(localStorage.getItem(MKEY)||'{}')||{}}catch(e){META={}}}return META};
-function touch(k){const id=String(k).split('_')[0];if(!id||id=='pref')return;metaGet()[id]=Date.now();if(!metaT)metaT=setTimeout(()=>{metaT=0;try{localStorage.setItem(MKEY,JSON.stringify(META))}catch(e){}},800)}
+function touch(k){const id=String(k).split('_')[0];if(!id||id=='pref'||id=='ui'||id=='zaxira')return;metaGet()[id]=Date.now();if(!metaT)metaT=setTimeout(()=>{metaT=0;try{localStorage.setItem(MKEY,JSON.stringify(META))}catch(e){}},800)}
 const S={
   get(k,d){try{const v=localStorage.getItem(PREFIX+k);return v==null?d:JSON.parse(v)}catch(e){return d}},
   set(k,v){try{localStorage.setItem(PREFIX+k,JSON.stringify(v));touch(k);return true}catch(e){return false}},

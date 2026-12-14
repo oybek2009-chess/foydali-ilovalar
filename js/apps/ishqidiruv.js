@@ -118,7 +118,7 @@ const job=id=>st.jobs.find(j=>j.id==id);
 const TABS=[['kanban','Doska'],['royxat','Ro‘yxat'],['tayyor','Suhbatga tayyorlanish'],['xat','Qo‘shimcha xat'],['stat','Statistika']];
 
 const CSS=`<style>
-#ishqidiruv .iq-tabs{margin-bottom:14px;overflow-x:auto;max-width:100%;flex-wrap:nowrap}#ishqidiruv .iq-tabs button{flex:none}
+#ishqidiruv .iq-tabs{margin-bottom:14px;flex-wrap:wrap;max-width:100%}#ishqidiruv .iq-tabs button{flex:none}
 #ishqidiruv .iq-st{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px;margin-bottom:14px}
 #ishqidiruv .iq-st .stat b{font-size:clamp(17px,2vw,22px)}
 #ishqidiruv .iq-ctl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}#ishqidiruv .iq-ctl input{flex:2 1 180px;width:auto}#ishqidiruv .iq-ctl select{flex:1 1 130px;width:auto}

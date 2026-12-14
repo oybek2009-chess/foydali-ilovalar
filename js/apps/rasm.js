@@ -157,7 +157,7 @@ const CSS=`<style>
 #rasm .rs-drop.on{border-color:var(--acc);background:var(--accs)}
 #rasm .rs-drop b{color:var(--ink);font-size:18px}
 #rasm .rs-drop svg{opacity:.6}
-#rasm .rs-pick{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#fff;border-radius:10px;padding:9px 18px;min-height:44px;font-weight:600;cursor:pointer}
+#rasm .rs-pick{display:inline-flex;align-items:center;gap:8px;background:var(--accb,var(--acc));color:#fff;border-radius:10px;padding:9px 18px;min-height:44px;font-weight:600;cursor:pointer}
 #rasm .rs-pick:hover{background:var(--acc2)}
 #rasm .rs-pick:focus-within{outline:3px solid var(--acc);outline-offset:2px}
 #rasm .rs-info{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;min-width:0}
@@ -192,13 +192,13 @@ const CSS=`<style>
 #rasm .rs-lock.on{background:var(--accs);color:var(--acc2);border-color:var(--acc)}
 #rasm .rs-pos{display:grid;grid-template-columns:repeat(3,44px);gap:4px}
 #rasm .rs-pos button{padding:0;min-height:36px;background:var(--soft);color:var(--ink);font-size:16px}
-#rasm .rs-pos button.on{background:var(--acc);color:#fff}
+#rasm .rs-pos button.on{background:var(--accb,var(--acc));color:#fff}
 #rasm .rs-exp h3{margin:0 0 8px}
 #rasm .rs-size{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;background:var(--soft);border-radius:10px;padding:8px 12px}
 #rasm .rs-size b{font-size:22px;font-variant-numeric:tabular-nums}
 #rasm .rs-out{display:flex;flex-direction:column;gap:8px;margin-top:8px}
 #rasm .rs-out img{max-width:100%;max-height:220px;object-fit:contain;border-radius:8px;border:1px solid var(--line);background:var(--soft)}
-#rasm .rs-out a.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--acc);color:#fff;border-radius:10px;padding:9px 16px;min-height:44px;font-weight:600;text-decoration:none}
+#rasm .rs-out a.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--accb,var(--acc));color:#fff;border-radius:10px;padding:9px 16px;min-height:44px;font-weight:600;text-decoration:none}
 #rasm .rs-hist{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 #rasm .rs-bl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
 #rasm .rs-bl li{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:8px}

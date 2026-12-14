@@ -113,7 +113,7 @@ const CSS=`<style>
 #sport .sp-cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;max-width:420px}
 #sport .sp-cal span{text-align:center;font-size:12px;color:var(--mut)}
 #sport .sp-cal button{min-height:40px;padding:0;background:var(--soft);color:var(--ink);font-weight:500;border-radius:9px;position:relative}
-#sport .sp-cal button.on{background:var(--acc);color:#fff}
+#sport .sp-cal button.on{background:var(--accb,var(--acc));color:#fff}
 #sport .sp-cal button.td{box-shadow:inset 0 0 0 2px var(--ink)}
 #sport .sp-cal button.sel{outline:3px solid var(--info);outline-offset:1px}
 #sport .sp-cal button:disabled{opacity:.4}

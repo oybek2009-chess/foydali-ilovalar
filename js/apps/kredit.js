@@ -91,7 +91,7 @@ const CSS=`<style>
 #kredit .kr-offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
 #kredit .kr-offers .box{display:flex;flex-direction:column;gap:10px}
 #kredit td.best,#kredit th.best{background:var(--accs)}
-#kredit .kr-badge{display:inline-block;background:var(--acc);color:#fff;border-radius:20px;padding:1px 9px;font-size:12px;font-weight:600;margin-left:6px}
+#kredit .kr-badge{display:inline-block;background:var(--accb,var(--acc));color:#fff;border-radius:20px;padding:1px 9px;font-size:12px;font-weight:600;margin-left:6px}
 </style>`;
 const CHEV='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
 

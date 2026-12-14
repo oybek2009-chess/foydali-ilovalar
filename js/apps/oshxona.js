@@ -130,7 +130,7 @@ setTimeout(boot,400);
 
 const TABS=[['taymer','Taymerlar'],['konv','O‘lchov'],['harorat','Harorat'],['retsept','Retseptni moslash'],['zichlik','Zichlik jadvali']];
 const CSS=`<style>
-#oshxona .os-tabs{margin-bottom:14px;overflow-x:auto;max-width:100%;flex-wrap:nowrap}#oshxona .os-tabs button{flex:none}
+#oshxona .os-tabs{margin-bottom:14px;flex-wrap:wrap;max-width:100%}#oshxona .os-tabs button{flex:none}
 #oshxona .os-add{display:grid;grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,.7fr)) auto;gap:8px;align-items:end}
 #oshxona .os-add label{font-size:13px}
 #oshxona .os-pre{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:8px}

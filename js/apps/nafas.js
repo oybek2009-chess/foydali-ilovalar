@@ -114,7 +114,7 @@ const TABS=[['nafas','Nafas mashqi'],['tinch','Tinchlanish'],['jurnal','Jurnal']
 const DISC=`<p class="nf-disc" role="note"><b>Tibbiy vosita emas.</b> Mashqlar umumiy tinchlanish uchun. Bosh aylansa yoki nafas yetishmasa — to‘xtating va odatdagidek nafas oling. Homiladorlik, yurak, bosim yoki nafas yo‘li kasalliklarida nafasni ushlab turish mashqlaridan oldin shifokor bilan maslahatlashing.</p>`;
 
 const CSS=`<style>
-#nafas .nf-tabs{margin-bottom:14px;overflow-x:auto;max-width:100%;flex-wrap:nowrap}#nafas .nf-tabs button{flex:none}
+#nafas .nf-tabs{margin-bottom:14px;flex-wrap:wrap;max-width:100%}#nafas .nf-tabs button{flex:none}
 #nafas .nf-main{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:start}
 #nafas .nf-stage{border-radius:20px;background:radial-gradient(circle at 50% 45%,color-mix(in srgb,var(--ph,var(--info)) 10%,var(--card)),var(--soft));border:1px solid var(--line);padding:16px;display:flex;flex-direction:column;align-items:center;gap:10px;min-height:400px;justify-content:center;text-align:center}
 #nafas .nf-wrap{position:relative;width:min(280px,72vw);aspect-ratio:1;display:grid;place-items:center}

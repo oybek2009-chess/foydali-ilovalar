@@ -97,7 +97,7 @@ const CSS=`<style>
 #toy .ty-hero{border-radius:16px;padding:16px 18px;background:linear-gradient(120deg,color-mix(in srgb,#d63384 14%,var(--soft)),var(--soft));display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;align-items:center;margin-bottom:14px}
 #toy .ty-hero h3{margin:0;font-size:21px}
 #toy .ty-cd{text-align:right}#toy .ty-cd b{display:block;font-size:clamp(26px,5vw,40px);line-height:1;color:var(--acc2);font-variant-numeric:tabular-nums}
-#toy .ty-tabs{margin-bottom:14px;overflow-x:auto;max-width:100%;flex-wrap:nowrap}#toy .ty-tabs button{flex:none}
+#toy .ty-tabs{margin-bottom:14px;flex-wrap:wrap;max-width:100%}#toy .ty-tabs button{flex:none}
 #toy .ty-st{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px;margin-bottom:14px}
 #toy .ty-st .stat b{font-size:clamp(17px,2vw,22px)}
 #toy .ty-ctl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}#toy .ty-ctl input{flex:2 1 180px;width:auto}#toy .ty-ctl select{flex:1 1 130px;width:auto}

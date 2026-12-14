@@ -109,12 +109,12 @@ function effConv(v,text){const c=st.opt.conv;if(c!='auto')return c;const sc=scri
 const convT={none:'O‘girmasdan',c2l:'Kirill → lotin',l2c:'Lotin → kirill',auto:'Avtomatik'};
 
 const CSS=`<style>
-#ovozli .ov-tabs{margin-bottom:12px;overflow-x:auto;max-width:100%;flex-wrap:nowrap}#ovozli .ov-tabs button{flex:none}
+#ovozli .ov-tabs{margin-bottom:12px;flex-wrap:wrap;max-width:100%}#ovozli .ov-tabs button{flex:none}
 #ovozli .ov-ta{min-height:220px;font-size:17px;line-height:1.6}
 #ovozli .ov-read{min-height:220px;max-height:60vh;overflow:auto;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:18px;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere}
 #ovozli .ov-read .ov-s{cursor:pointer;border-radius:5px;transition:background .2s}#ovozli .ov-read .ov-s:hover{background:var(--soft2)}
 #ovozli .ov-read .ov-s.on{background:color-mix(in srgb,var(--acc) 22%,transparent);box-shadow:0 0 0 2px color-mix(in srgb,var(--acc) 22%,transparent)}
-#ovozli .ov-read .ov-s.done{color:var(--mut)}#ovozli .ov-read mark{background:var(--acc);color:#fff;border-radius:4px;padding:0 1px}
+#ovozli .ov-read .ov-s.done{color:var(--mut)}#ovozli .ov-read mark{background:var(--accb,var(--acc));color:#fff;border-radius:4px;padding:0 1px}
 #ovozli .ov-ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
 #ovozli .ov-play{min-width:130px;min-height:52px;font-size:18px;border-radius:14px}
 #ovozli .ov-ctl .ghost{min-height:44px}
