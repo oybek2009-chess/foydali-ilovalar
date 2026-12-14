@@ -68,6 +68,7 @@ const APPS=[
  ['kalkulyator','Kalkulyator'],['sekundomer','Sekundomer va taymer'],['tasodif','Tasodifiy tanlov'],['qrkod','QR-kod'],['kartochka','So‘z kartochkalari'],
  ['yozish','Yozish tezligi'],['kundalik','Kundalik'],['jadval','Dars jadvali'],['kommunal','Kommunal to‘lovlar'],['xarid','Xarid ro‘yxati'],
  ['namoz','Namoz vaqtlari'],['tasbeh','Tasbeh va sanagich'],['zakot','Zakot kalkulyatori'],['maosh','Ish haqi'],['qarz','Qarz daftari'],['jamgarma','Jamg‘arma maqsadlari'],['avto','Avtomobil daftari'],['tugilgan','Tug‘ilgan kunlar'],['retsept','Retseptlar'],['dori','Dorilar jadvali'],['uyqu','Uyqu'],['sport','Mashg‘ulotlar'],['kitob','Kitob o‘qish'],['matematika','Og‘zaki hisob'],['shaxmat','Shaxmat soati'],
+ ['hujjat','Hujjat namunalari'],['rang','Rang vositalari'],['asboblar','O‘lchov asboblari'],['qurilish','Qurilish kalkulyatori'],['savdo','Savdo daftari'],['suv','Suv ichish'],['homila','Homiladorlik'],['baho','Baholar'],['sudoku','Sudoku'],['xatm','Qur’on xatmi'],
  ['zaxira','Sozlamalar va zaxira']];
 const DESC={
  vazifalar:'Ro‘yxatlar, muddatlar, muhimlik, takrorlanuvchi ishlar',odatlar:'Kunlik odatlar, seriyalar va oylik kalendar',
@@ -82,16 +83,17 @@ const DESC={
  kundalik:'Kayfiyat, minnatdorchilik, kalendar va statistika',jadval:'Haftalik jadval, hozirgi dars, uy vazifalari',
  kommunal:'Hisoblagichlar, tariflar, to‘lovlar tarixi',xarid:'Narxli xarid ro‘yxati, byudjet, shablonlar',
  zaxira:'Ko‘rinish, zaxira nusxa va ma’lumotlar',
+ hujjat:'Ariza, tushuntirish xati, ishonchnoma, tilxat',rang:'HEX/RGB/HSL, palitralar, kontrast, gradient',asboblar:'Chizg‘ich, daraja, kompas, shovqin o‘lchagich',qurilish:'Sotix, g‘isht, beton, kafel, bo‘yoq, smeta',savdo:'Tovarlar, ombor, sotuv, foyda, nasiya',suv:'Kunlik me’yor, stakanlar, eslatma, tarix',homila:'Tug‘ish sanasi, haftalar, tepish va to‘lg‘oq hisobi',baho:'O‘rtacha ball, GPA, chorak va semestr',sudoku:'4 daraja, qalamcha, maslahat, kunlik jumboq',xatm:'O‘qish rejasi, juzlar, kunlik sahifa, guruh xatmi',
  namoz:'Bomdoddan Xuftongacha, keyingi namozgacha sanoq, oylik jadval, qibla',tasbeh:'Zikrlar, 33/99 maqsad, kunlik tarix, sanagichlar',zakot:'Nisob, 2,5 % zakot, fitr sadaqasi, fidya',maosh:'Hisoblangan va qo‘lga tegadigan maosh, soliq, ta’til puli',qarz:'Kim kimga qarzdor, qisman to‘lovlar, muddatlar',jamgarma:'Maqsadlar, oylik reja, 52 haftalik jamg‘arma',avto:'Yoqilg‘i sarfi, servis eslatmalari, xarajatlar',tugilgan:'Yaqinlashayotgan sanalar, sovg‘alar, tabrik matnlari',retsept:'O‘zbek taomlari, porsiyani hisoblash, pishirish rejimi',dori:'Bugungi dozalar, kurs, qoldiq va eslatma',uyqu:'Uyqu sikllari, jurnal, o‘rtacha davomiylik, oq shovqin',sport:'Yondashuvlar, dam olish taymeri, rekordlar, progress',kitob:'O‘qish jurnali, yillik maqsad, iqtiboslar',matematika:'Misollar, sprint, ko‘paytirish jadvali',shaxmat:'Ikki o‘yinchi soati: Fisher, kechikish, nazoratlar',bosh:'Barcha ilovalar va bugungi holat'};
 const GROUPS=[
  ['Kundalik ishlar',['vazifalar','odatlar','eslatmalar','kundalik','jadval','xarid','tugilgan','retsept']],
- ['Pul va hisob-kitob',['xarajatlar','kredit','hisob','kommunal','maosh','qarz','jamgarma','avto']],
- ['Hisoblagichlar',['kalkulyator','konvertor','sana']],
- ['Salomatlik',['tmi','dori','uyqu','sport']],
+ ['Pul va hisob-kitob',['xarajatlar','kredit','hisob','kommunal','maosh','qarz','jamgarma','avto','savdo']],
+ ['Hisoblagichlar',['kalkulyator','konvertor','sana','qurilish']],
+ ['Salomatlik',['tmi','dori','uyqu','sport','suv','homila']],
  ['Vaqt',['pomodoro','sekundomer','shaxmat']],
- ['O‘rganish',['kartochka','yozish','kitob','matematika']],
- ['Ibodat',['namoz','tasbeh','zakot']],
- ['Vositalar',['matn','parol','qrkod','tasodif']]];
+ ['O‘rganish',['kartochka','yozish','kitob','matematika','baho','sudoku']],
+ ['Ibodat',['namoz','tasbeh','zakot','xatm']],
+ ['Vositalar',['matn','parol','qrkod','tasodif','hujjat','rang','asboblar']]];
 const GCOL=['#ff4f00','#1f8a4c','#1d6fb8','#d63384','#8e44ad','#b7791f','#2b7a4b','#0f8a8a'];
 const groupOf=id=>GROUPS.findIndex(g=>g[1].includes(id));
 const ICONS={
@@ -133,6 +135,16 @@ const ICONS={
  kitob:'M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z',
  matematika:'M5 7h5 M7.5 4.5v5 M14 7h5 M5 16.5l4 4 M9 16.5l-4 4 M14 16h5 M14 19.5h5',
  shaxmat:'M9 20h6 M8 20l1-6h6l1 6 M9 14c-1-2-1-4 0-5h6c1 1 1 3 0 5 M10 9V6h4v3 M12 3v3',
+ hujjat:'M6 3h9l4 4v14H6z M14 3v5h5 M9 12h6 M9 16h6 M9 8h2',
+ rang:'M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5 1-2 2.5-2H18a3 3 0 0 0 3-3c0-4.5-4-8.5-9-8.5z M7.5 11h.01 M10 7h.01 M15 7.5h.01',
+ asboblar:'M3 17l14-14 4 4-14 14z M7 13l2 2 M10 10l2 2 M13 7l2 2',
+ qurilish:'M3 21h18 M5 21V11l7-6 7 6v10 M9 21v-6h6v6 M3 12l9-8 9 8',
+ savdo:'M3 9l1.5-5h15L21 9 M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z M5 13v8h14v-8 M10 21v-5h4v5',
+ suv:'M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z M9 14a3 3 0 0 0 3 3',
+ homila:'M12 7a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z M9 22v-6l-1-4a4 4 0 0 1 4-4h0a4 4 0 0 1 3.5 2.2c1.6.6 2.5 2.1 2.5 3.8 0 2.2-1.8 4-4 4h-1v4',
+ baho:'M3 9l9-5 9 5-9 5z M7 11.5V16c0 1.5 2.5 3 5 3s5-1.5 5-3v-4.5 M21 9v5',
+ sudoku:'M4 4h16v16H4z M9.3 4v16 M14.7 4v16 M4 9.3h16 M4 14.7h16',
+ xatm:'M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z M4 19V5 M8 7h6 M8 10h4 M15.5 13l-1.5 1.5 1.5 1.5',
  zaxira:'M4 6h9 M17 6h3 M4 12h3 M11 12h9 M4 18h11 M19 18h1 M15 4v4 M9 10v4 M17 16v4',
  star:'M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z',
  search:'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14z M21 21l-4.5-4.5',
@@ -167,7 +179,8 @@ function pushRecent(id){if(id=='bosh'||id=='zaxira')return;PREF.recent=[id].conc
 let navQ='';
 function renderNav(){const nav=$('nav');if(!nav||SINGLE)return;const q=navQ.toLowerCase().trim();
   const link=id=>`<a href="#${id}" data-id="${id}" class="${id==cur?'on':''}" title="${esc(DESC[id]||'')}">${icon(id,19)}<span class="nt">${esc(titleOf(id))}</span>${PREF.fav.includes(id)?icon('star',14,'fv'):''}</a>`;
-  let h=link('bosh')+`<div class="nsearch">${icon('search',16)}<input id="fi-nq" placeholder="Menyudan qidirish" value="${esc(navQ)}" autocomplete="off" aria-label="Menyudan qidirish"></div>`;
+  const nApps=APPS.length-2,curT=cur&&cur!='bosh'?titleOf(cur):'Bosh sahifa';
+  let h=`<button type="button" class="nmob" id="fi-nm" aria-expanded="${nav.classList.contains('open')}" aria-controls="nav">${icon(cur||'bosh',19)}<span class="nt">${esc(curT)}</span><span class="nmc">${nav.classList.contains('open')?'Yopish':'Barcha ilovalar · '+nApps}</span>${icon('chev',16,'nmchev')}</button>`+link('bosh')+`<div class="nsearch">${icon('search',16)}<input id="fi-nq" placeholder="Menyudan qidirish" value="${esc(navQ)}" autocomplete="off" aria-label="Menyudan qidirish"></div>`;
   if(q){const m=APPS.filter(a=>a[0]!='bosh'&&(a[1].toLowerCase().includes(q)||(DESC[a[0]]||'').toLowerCase().includes(q)));h+=m.length?m.map(a=>link(a[0])).join(''):'<p class="muted small nempty">Topilmadi</p>'}
   else{if(PREF.fav.length)h+=`<div class="grp"><div class="grp-h fixed">${icon('star',14)}Sevimlilar</div>${PREF.fav.filter(id=>DESC[id]).map(link).join('')}</div>`;
     h+=GROUPS.map(([g,ids],gi)=>{const closed=PREF.closed[gi]&&!ids.includes(cur);return`<div class="grp${closed?' closed':''}"><button class="grp-h" data-g="${gi}" aria-expanded="${!closed}"><i class="gdot" style="background:${GCOL[gi]}"></i>${esc(g)}<span class="gc">${ids.length}</span>${icon('chev',14,'gchev')}</button><div class="grp-b">${ids.map(link).join('')}</div></div>`}).join('')}
@@ -177,7 +190,10 @@ function renderNav(){const nav=$('nav');if(!nav||SINGLE)return;const q=navQ.toLo
 function navEvents(){const nav=$('nav');
   nav.addEventListener('input',e=>{if(e.target.id=='fi-nq'){navQ=e.target.value;renderNav()}});
   nav.addEventListener('keydown',e=>{if(e.target.id=='fi-nq'){if(e.key=='Escape'){navQ='';renderNav()}if(e.key=='Enter'){const a=nav.querySelector('a[data-id]:not([data-id=bosh])');if(a){e.preventDefault();navQ='';go(a.dataset.id);renderNav()}}}});
-  nav.addEventListener('click',e=>{const g=e.target.closest('.grp-h[data-g]');if(g){const gi=g.dataset.g;PREF.closed=Object.assign({},PREF.closed,{[gi]:!PREF.closed[gi]});savePref();renderNav();return}
+  const setOpen=v=>{nav.classList.toggle('open',v);if(!v)navQ='';renderNav();if(v){const i=$('fi-nq');if(i&&matchMedia('(hover:hover)').matches)i.focus({preventScroll:true})}};
+  document.addEventListener('keydown',e=>{if(e.key=='Escape'&&nav.classList.contains('open')&&!document.querySelector('.modal')){setOpen(false);const b=$('fi-nm');b&&b.focus()}});
+  document.addEventListener('click',e=>{if(nav.classList.contains('open')&&e.target.isConnected&&!e.target.closest('nav'))setOpen(false)});
+  nav.addEventListener('click',e=>{if(e.target.closest('#fi-nm')){setOpen(!nav.classList.contains('open'));return}if(e.target.closest('a[data-id]')&&nav.classList.contains('open')){nav.classList.remove('open');navQ=''}const g=e.target.closest('.grp-h[data-g]');if(g){const gi=g.dataset.g;PREF.closed=Object.assign({},PREF.closed,{[gi]:!PREF.closed[gi]});savePref();renderNav();return}
     if(e.target.closest('#fi-help'))keyHelp()})}
 
 function route(){let h=location.hash.slice(1);if(!APPS.some(a=>a[0]==h))h='bosh';
@@ -196,7 +212,7 @@ const summ=id=>{const d=DEF[id];if(d&&d.summary){try{const s=d.summary();if(s)re
 function card(id){const s=summ(id),gi=groupOf(id),fav=PREF.fav.includes(id);
   return`<div class="dcard" style="--g:${GCOL[gi]||'var(--acc)'}"><a href="${hrefOf(id)}" class="dlink"><span class="dic">${icon(id,22)}</span><b>${esc(titleOf(id))}</b><span class="dd">${esc(DESC[id]||'')}</span><span class="v">${esc(s.value)}</span><span class="l">${esc(s.label)}</span></a><button class="dfav${fav?' on':''}" data-fav="${id}" aria-pressed="${fav}" aria-label="${fav?'Sevimlilardan olish':'Sevimlilarga qo‘shish'}" title="${fav?'Sevimlilardan olish':'Sevimlilarga qo‘shish'}">${icon('star',18)}</button></div>`}
 app('bosh',{init(el){el.innerHTML=`<div class="hero"><div><h2 id="bosh-hi"></h2><p class="sub" id="bosh-d"></p></div><div class="sb-wrap"><div class="clock mono" id="bosh-c" aria-label="Hozirgi vaqt — katta soatni ochish"></div><div class="sb-btns"><button type="button" class="ghost sm" id="sb-big" title="Soatni kattalashtirish">Kattalashtirish</button><button type="button" class="ghost sm" id="sb-set" title="Soat uslubi, shrifti va foni">Soat uslubi</button></div></div></div>
-  <div class="dsearch">${icon('search',20)}<input id="bosh-q" placeholder="37 ta ilova ichidan qidiring: masalan, kredit, parol, vaqt…" autocomplete="off" aria-label="Ilova qidirish"><kbd>/</kbd></div>
+  <div class="dsearch">${icon('search',20)}<input id="bosh-q" placeholder="47 ta ilova ichidan qidiring: masalan, kredit, parol, vaqt…" autocomplete="off" aria-label="Ilova qidirish"><kbd>/</kbd></div>
   <div class="row tight" id="bosh-f" style="margin:12px 0 4px"></div>
   <div id="bosh-g"></div>
   <div class="tips"><span>${icon('key',16)} Tez o‘tish: <kbd>Ctrl</kbd>+<kbd>K</kbd></span><span>Barcha tugmalar: <kbd>?</kbd></span><span>Ilovalar orasida: <kbd>Alt</kbd>+<kbd>←</kbd> <kbd>→</kbd></span><span>Ko‘rinishni o‘zgartirish: <a href="#zaxira">Sozlamalar</a></span></div>`;

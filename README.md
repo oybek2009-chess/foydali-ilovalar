@@ -2,7 +2,7 @@
 
 ![Foydali ilovalar](img/muqova-katta.jpg)
 
-O‘zbek tilidagi 37 ta kundalik ilova. Hammasi brauzerda ishlaydi, o‘rnatish shart emas. Ma’lumotlar faqat sizning qurilmangizda (localStorage) saqlanadi.
+O‘zbek tilidagi 47 ta kundalik ilova. Hammasi brauzerda ishlaydi, o‘rnatish shart emas. Ma’lumotlar faqat sizning qurilmangizda (localStorage) saqlanadi.
 
 **Hammasi bitta joyda:** https://oybek2009-chess.github.io/foydali-ilovalar/
 
@@ -45,6 +45,16 @@ O‘zbek tilidagi 37 ta kundalik ilova. Hammasi brauzerda ishlaydi, o‘rnatish 
 | Kitob o‘qish | https://oybek2009-chess.github.io/foydali-ilovalar/kitob/ | Kitoblar ro‘yxati, o‘qish jurnali, tugatish sanasi prognozi, yillik maqsad va iqtiboslar. |
 | Og‘zaki hisob | https://oybek2009-chess.github.io/foydali-ilovalar/matematika/ | Og‘zaki hisob mashqi: to‘rt amal, 60 soniyalik sprint, ko‘paytirish jadvali, xatolar ustida ishlash va profillar. |
 | Shaxmat soati | https://oybek2009-chess.github.io/foydali-ilovalar/shaxmat/ | Ikki o‘yinchi uchun shaxmat soati: tayyor nazoratlar, Fisher va Bronshteyn qo‘shimchasi, o‘yinlar tarixi. |
+| Hujjat namunalari | https://oybek2009-chess.github.io/foydali-ilovalar/hujjat/ | Ariza, tushuntirish xati, ishonchnoma, tilxat va rezyume namunalari: to‘ldirish, nusxa olish, chop etish, Kirill yozuvi. |
+| Rang vositalari | https://oybek2009-chess.github.io/foydali-ilovalar/rang/ | Rang tanlash va formatlar, palitra yaratish, WCAG kontrast tekshiruvi, gradient va saqlangan ranglar. |
+| O‘lchov asboblari | https://oybek2009-chess.github.io/foydali-ilovalar/asboblar/ | Ekrandagi chizg‘ich, telefon datchiklari bilan daraja va kompas, shovqin darajasi va burchak o‘lchagich. |
+| Qurilish kalkulyatori | https://oybek2009-chess.github.io/foydali-ilovalar/qurilish/ | Yer maydoni (sotix), g‘isht, beton, kafel, bo‘yoq, oboy va laminat hisobi hamda umumiy smeta. |
+| Savdo daftari | https://oybek2009-chess.github.io/foydali-ilovalar/savdo/ | Kichik do‘kon uchun: tovarlar va qoldiq, kirim, tezkor sotuv, nasiya daftari, kassa va foyda hisobotlari. |
+| Suv ichish | https://oybek2009-chess.github.io/foydali-ilovalar/suv/ | Kunlik suv me’yori, bir bosishda qo‘shish, ichimliklar, eslatmalar, seriya va haftalik grafik. |
+| Homiladorlik | https://oybek2009-chess.github.io/foydali-ilovalar/homila/ | Taxminiy tug‘ish sanasi, hafta-hafta ma’lumot, tekshiruvlar, tepishlar va to‘lg‘oq hisoblagichi, vazn nazorati. |
+| Baholar | https://oybek2009-chess.github.io/foydali-ilovalar/baho/ | Maktab baholari va chorak o‘rtachasi, universitet GPA va kreditlar, maqsadli ball rejalashtiruvchi. |
+| Sudoku | https://oybek2009-chess.github.io/foydali-ilovalar/sudoku/ | Raqamli jumboq: 4 daraja, qalamcha belgilar, bekor qilish, maslahat, kunlik jumboq va statistika. |
+| Qur’on xatmi | https://oybek2009-chess.github.io/foydali-ilovalar/xatm/ | Qur’on xatmi rejasi: kunlik sahifa, juz va suralar bo‘yicha belgilash, Ramazon xatmi va guruh xatmi. |
 
 ## Tuzilishi
 
